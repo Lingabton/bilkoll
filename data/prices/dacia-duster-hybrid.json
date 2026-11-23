@@ -1,36 +1,36 @@
 {
   "model_id": "dacia-duster-hybrid",
-  "scraped_at": "2026-11-16T17:39:14.731657+00:00",
+  "scraped_at": "2026-11-23T19:59:25.990581+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 264957,
-      "count": 29,
-      "total_on_page": 38,
+      "median_price": 269421,
+      "count": 30,
+      "total_on_page": 35,
       "price_type": "estimated_transaction",
       "p5_price": 213807,
-      "p95_price": 318618,
+      "p95_price": 313782,
       "min_price": 213807,
       "max_price": 318618,
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 264957,
-      "count": 9,
-      "total_on_page": 9,
+      "median_price": 271513,
+      "count": 6,
+      "total_on_page": 6,
       "price_type": "estimated_transaction",
-      "p5_price": 194835,
+      "p5_price": 176514,
       "p95_price": 311829,
-      "min_price": 194835,
+      "min_price": 176514,
       "max_price": 311829,
       "median_mileage_mil": 20241
     }
   },
   "validation": {
-    "is_monotonic": true,
-    "min_count_per_year": 9,
+    "is_monotonic": false,
+    "min_count_per_year": 6,
     "confidence": "low"
   }
 }

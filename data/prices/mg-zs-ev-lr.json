@@ -1,6 +1,6 @@
 {
   "model_id": "mg-zs-ev-lr",
-  "scraped_at": "2026-11-16T17:38:25.002646+00:00",
+  "scraped_at": "2026-11-23T19:58:35.764147+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -12,24 +12,24 @@
       "price_type": "estimated_transaction"
     },
     "2022": {
-      "median_price": 218457,
+      "median_price": 213574,
       "count": 14,
       "total_on_page": 22,
       "price_type": "estimated_transaction",
-      "p5_price": 181257,
+      "p5_price": 176514,
       "p95_price": 227840,
-      "min_price": 181257,
+      "min_price": 176514,
       "max_price": 227840
     },
     "2021": {
       "median_price": 139407,
-      "count": 54,
+      "count": 57,
       "total_on_page": 78,
       "price_type": "estimated_transaction",
       "p5_price": 130107,
       "p95_price": 167214,
       "min_price": 120807,
-      "max_price": 185907
+      "max_price": 223107
     }
   },
   "validation": {

@@ -1,6 +1,6 @@
 {
   "model_id": "hyundai-kona-ev",
-  "scraped_at": "2026-11-16T14:27:51.991552+00:00",
+  "scraped_at": "2026-11-23T16:48:47.400159+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -38,13 +38,13 @@
       "max_price": 404457
     },
     "2022": {
-      "median_price": 203623,
-      "count": 6,
-      "total_on_page": 6,
+      "median_price": 212040,
+      "count": 9,
+      "total_on_page": 9,
       "price_type": "estimated_transaction",
-      "p5_price": 185907,
+      "p5_price": 176607,
       "p95_price": 260214,
-      "min_price": 185907,
+      "min_price": 176607,
       "max_price": 260214
     },
     "2021": {

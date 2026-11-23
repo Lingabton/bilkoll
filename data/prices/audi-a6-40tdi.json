@@ -1,19 +1,19 @@
 {
   "model_id": "audi-a6-40tdi",
-  "scraped_at": "2026-11-16T17:07:12.413850+00:00",
+  "scraped_at": "2026-11-23T19:26:32.069463+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 399807,
-      "count": 57,
+      "median_price": 404038,
+      "count": 56,
       "total_on_page": 60,
       "price_type": "estimated_transaction",
       "p5_price": 344007,
-      "p95_price": 664950,
+      "p95_price": 640770,
       "min_price": 343170,
-      "max_price": 716007,
+      "max_price": 677970,
       "median_mileage_mil": 20250
     },
     "2024": {

@@ -1,6 +1,6 @@
 {
   "model_id": "vw-tiguan-etsi",
-  "scraped_at": "2026-11-16T15:05:04.726745+00:00",
+  "scraped_at": "2026-11-23T17:25:28.664327+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,8 +17,8 @@
     },
     "2024": {
       "median_price": 306807,
-      "count": 24,
-      "total_on_page": 24,
+      "count": 25,
+      "total_on_page": 25,
       "price_type": "estimated_transaction",
       "p5_price": 218457,
       "p95_price": 381114,
@@ -27,63 +27,63 @@
       "median_mileage_mil": 20240
     },
     "2023": {
-      "median_price": 278070,
-      "count": 15,
-      "total_on_page": 15,
+      "median_price": 278442,
+      "count": 12,
+      "total_on_page": 12,
       "price_type": "estimated_transaction",
       "p5_price": 241335,
-      "p95_price": 353307,
+      "p95_price": 297507,
       "min_price": 241335,
-      "max_price": 353307
+      "max_price": 297507
     },
     "2022": {
-      "median_price": 255610,
-      "count": 28,
-      "total_on_page": 28,
+      "median_price": 260121,
+      "count": 27,
+      "total_on_page": 26,
       "price_type": "estimated_transaction",
       "p5_price": 204507,
-      "p95_price": 334707,
+      "p95_price": 334614,
       "min_price": 204321,
       "max_price": 399807
     },
     "2021": {
-      "median_price": 232407,
-      "count": 33,
+      "median_price": 231430,
+      "count": 32,
       "total_on_page": 34,
       "price_type": "estimated_transaction",
       "p5_price": 204507,
-      "p95_price": 268770,
+      "p95_price": 260307,
       "min_price": 195207,
       "max_price": 371814
     },
     "2020": {
-      "median_price": 222874,
+      "median_price": 222595,
       "count": 60,
-      "total_on_page": 61,
+      "total_on_page": 56,
       "price_type": "estimated_transaction",
-      "p5_price": 185907,
+      "p5_price": 166284,
       "p95_price": 251007,
-      "min_price": 139407,
+      "min_price": 138570,
       "max_price": 297507
     },
     "2019": {
-      "median_price": 199764,
-      "count": 24,
-      "total_on_page": 24,
+      "median_price": 199857,
+      "count": 22,
+      "total_on_page": 22,
       "price_type": "estimated_transaction",
-      "p5_price": 157170,
-      "p95_price": 260307,
+      "p5_price": 158007,
+      "p95_price": 251007,
       "min_price": 130107,
       "max_price": 268770
     },
     "2018": {
-      "median_price": 181350,
-      "count": 75,
+      "median_price": 176700,
+      "count": 77,
       "total_on_page": 80,
       "price_type": "estimated_transaction",
-      "p5_price": 111507,
-      "p95_price": 232128,
-      "min_price": 79050,
+      "p5_price": 120807,
+      "p95_price": 241707,
+      "min_price": 83700,
       "max_price": 1125114
     },
     "2017": {
@@ -97,14 +97,14 @@
       "max_price": 231570
     },
     "2016": {
-      "median_price": 169213,
+      "median_price": 162238,
       "count": 12,
       "total_on_page": 12,
       "price_type": "estimated_transaction",
       "p5_price": 82770,
-      "p95_price": 641607,
+      "p95_price": 209157,
       "min_price": 82770,
-      "max_price": 641607
+      "max_price": 209157
     }
   },
   "validation": {

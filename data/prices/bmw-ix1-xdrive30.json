@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-ix1-xdrive30",
-  "scraped_at": "2026-11-16T14:34:17.474025+00:00",
+  "scraped_at": "2026-11-23T16:55:49.480677+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -26,8 +26,8 @@
       "max_price": 464070
     },
     "2023": {
-      "median_price": 379905,
-      "count": 35,
+      "median_price": 371907,
+      "count": 29,
       "total_on_page": 36,
       "price_type": "estimated_transaction",
       "p5_price": 316107,

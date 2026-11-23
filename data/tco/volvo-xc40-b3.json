@@ -1,6 +1,6 @@
 {
   "model_id": "volvo-xc40-b3",
-  "calculated_at": "2026-11-16T17:39:16.869436+00:00",
+  "calculated_at": "2026-11-23T19:59:28.071967+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 301249,
-    "monthly_cost": 6276,
+    "total_cost": 297482,
+    "monthly_cost": 6198,
     "cost_per_mil": 50,
     "breakdown": {
-      "depreciation": 146297,
+      "depreciation": 142530,
       "fuel": 75480,
       "tax": 28182,
       "insurance": {
@@ -33,45 +33,45 @@
       },
       {
         "year": 1,
-        "value": 344007,
+        "value": 348657,
         "confidence": "medium",
-        "data_points": 168
+        "data_points": 177
       },
       {
         "year": 2,
-        "value": 329220,
+        "value": 325314,
         "confidence": "medium",
-        "data_points": 61
+        "data_points": 63
       },
       {
         "year": 3,
-        "value": 302882,
+        "value": 299288,
         "confidence": "adjusted",
-        "data_points": 41
+        "data_points": 46
       },
       {
         "year": 4,
-        "value": 283603,
+        "value": 287370,
         "confidence": "medium",
-        "data_points": 90
+        "data_points": 92
       },
       {
         "year": 5,
-        "value": 278070,
+        "value": 269607,
         "confidence": "medium",
-        "data_points": 135
+        "data_points": 143
       },
       {
         "year": 6,
-        "value": 264957,
+        "value": 259005,
         "confidence": "medium",
-        "data_points": 70
+        "data_points": 73
       },
       {
         "year": 7,
         "value": 240870,
         "confidence": "medium",
-        "data_points": 43
+        "data_points": 42
       },
       {
         "year": 8,

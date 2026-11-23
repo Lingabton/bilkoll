@@ -1,6 +1,6 @@
 {
   "model_id": "mg-mg4-standard",
-  "scraped_at": "2026-11-16T15:33:04.765985+00:00",
+  "scraped_at": "2026-11-23T17:52:35.832449+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -12,7 +12,7 @@
       "price_type": "estimated_transaction"
     },
     "2024": {
-      "median_price": 256628,
+      "median_price": 254303,
       "count": 2,
       "total_on_page": 2,
       "price_type": "estimated_transaction"
@@ -20,7 +20,7 @@
     "2023": {
       "median_price": 213807,
       "count": 45,
-      "total_on_page": 45,
+      "total_on_page": 39,
       "price_type": "estimated_transaction",
       "p5_price": 185814,
       "p95_price": 371990,

@@ -1,6 +1,6 @@
 {
   "model_id": "suzuki-s-cross-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.872713+00:00",
+  "calculated_at": "2026-11-23T19:59:28.076976+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -33,7 +33,7 @@
       },
       {
         "year": 1,
-        "value": 312340,
+        "value": 319315,
         "confidence": "medium",
         "data_points": 34
       },
@@ -45,15 +45,15 @@
       },
       {
         "year": 3,
-        "value": 250170,
+        "value": 245752,
         "confidence": "medium",
-        "data_points": 9
+        "data_points": 10
       },
       {
         "year": 4,
         "value": 213807,
         "confidence": "medium",
-        "data_points": 8
+        "data_points": 7
       },
       {
         "year": 5,

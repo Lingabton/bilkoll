@@ -1,6 +1,6 @@
 {
   "model_id": "vw-id7-pro",
-  "calculated_at": "2026-11-16T17:39:16.865671+00:00",
+  "calculated_at": "2026-11-23T19:59:28.063256+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 340802,
-    "monthly_cost": 7100,
+    "total_cost": 341130,
+    "monthly_cost": 7107,
     "cost_per_mil": 57,
     "breakdown": {
-      "depreciation": 273448,
+      "depreciation": 273776,
       "fuel": 16524,
       "tax": 1440,
       "insurance": {
@@ -39,43 +39,43 @@
       },
       {
         "year": 2,
-        "value": 408642,
+        "value": 408218,
         "confidence": "medium",
-        "data_points": 16
+        "data_points": 14
       },
       {
         "year": 3,
-        "value": 359604,
+        "value": 359231,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 4,
-        "value": 316452,
+        "value": 316124,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 5,
-        "value": 278478,
+        "value": 278189,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 6,
-        "value": 245060,
+        "value": 244806,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 215653,
+        "value": 215429,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 189775,
+        "value": 189578,
         "confidence": "estimated",
         "data_points": 0
       }

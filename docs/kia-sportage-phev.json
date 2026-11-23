@@ -1,6 +1,6 @@
 {
   "model_id": "kia-sportage-phev",
-  "calculated_at": "2026-11-16T17:39:16.870288+00:00",
+  "calculated_at": "2026-11-23T19:59:28.073342+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -35,19 +35,19 @@
         "year": 1,
         "value": 381207,
         "confidence": "medium",
-        "data_points": 132
+        "data_points": 131
       },
       {
         "year": 2,
-        "value": 362607,
+        "value": 362560,
         "confidence": "medium",
-        "data_points": 83
+        "data_points": 88
       },
       {
         "year": 3,
-        "value": 315456,
+        "value": 316107,
         "confidence": "medium",
-        "data_points": 181
+        "data_points": 182
       },
       {
         "year": 4,

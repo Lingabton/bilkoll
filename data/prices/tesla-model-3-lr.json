@@ -1,6 +1,6 @@
 {
   "model_id": "tesla-model-3-lr",
-  "scraped_at": "2026-11-16T13:46:51.083013+00:00",
+  "scraped_at": "2026-11-23T16:06:07.511934+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -11,73 +11,73 @@
       "total_on_page": 5,
       "price_type": "estimated_transaction",
       "p5_price": 409190,
-      "p95_price": 446214,
+      "p95_price": 464907,
       "min_price": 409190,
-      "max_price": 446214
+      "max_price": 464907
     },
     "2024": {
-      "median_price": 399760,
-      "count": 54,
-      "total_on_page": 57,
+      "median_price": 409148,
+      "count": 56,
+      "total_on_page": 54,
       "price_type": "estimated_transaction",
-      "p5_price": 352460,
+      "p5_price": 352470,
       "p95_price": 502014,
       "min_price": 344007,
       "max_price": 604314
     },
     "2023": {
-      "median_price": 306807,
+      "median_price": 310610,
       "count": 35,
       "total_on_page": 35,
       "price_type": "estimated_transaction",
       "p5_price": 283464,
-      "p95_price": 427707,
+      "p95_price": 370047,
       "min_price": 278907,
       "max_price": 478475
     },
     "2022": {
-      "median_price": 311364,
-      "count": 21,
-      "total_on_page": 22,
+      "median_price": 288114,
+      "count": 23,
+      "total_on_page": 23,
       "price_type": "estimated_transaction",
       "p5_price": 246264,
-      "p95_price": 334790,
+      "p95_price": 333860,
       "min_price": 223107,
-      "max_price": 347810
+      "max_price": 341300
     },
     "2021": {
-      "median_price": 269514,
+      "median_price": 269560,
       "count": 66,
-      "total_on_page": 66,
+      "total_on_page": 61,
       "price_type": "estimated_transaction",
-      "p5_price": 209250,
+      "p5_price": 209157,
       "p95_price": 322700,
       "min_price": 144150,
       "max_price": 650907
     },
     "2020": {
-      "median_price": 240870,
-      "count": 41,
-      "total_on_page": 42,
+      "median_price": 241707,
+      "count": 39,
+      "total_on_page": 41,
       "price_type": "estimated_transaction",
-      "p5_price": 185070,
+      "p5_price": 175584,
       "p95_price": 325407,
       "min_price": 167307,
-      "max_price": 1208907
+      "max_price": 398970
     },
     "2019": {
-      "median_price": 227664,
-      "count": 36,
-      "total_on_page": 38,
+      "median_price": 220782,
+      "count": 44,
+      "total_on_page": 44,
       "price_type": "estimated_transaction",
       "p5_price": 172050,
-      "p95_price": 279000,
+      "p95_price": 278907,
       "min_price": 158100,
       "max_price": 348657
     }
   },
   "validation": {
-    "is_monotonic": false,
+    "is_monotonic": true,
     "min_count_per_year": 5,
     "confidence": "low"
   }

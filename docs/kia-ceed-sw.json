@@ -1,6 +1,6 @@
 {
   "model_id": "kia-ceed-sw",
-  "calculated_at": "2026-11-16T17:39:16.875302+00:00",
+  "calculated_at": "2026-11-23T19:59:28.081164+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -41,7 +41,7 @@
         "year": 2,
         "value": 222370,
         "confidence": "adjusted",
-        "data_points": 80
+        "data_points": 75
       },
       {
         "year": 3,
@@ -53,7 +53,7 @@
         "year": 4,
         "value": 188213,
         "confidence": "adjusted",
-        "data_points": 27
+        "data_points": 25
       },
       {
         "year": 5,
@@ -63,25 +63,25 @@
       },
       {
         "year": 6,
-        "value": 169162,
+        "value": 171110,
+        "confidence": "medium",
+        "data_points": 15
+      },
+      {
+        "year": 7,
+        "value": 151032,
+        "confidence": "medium",
+        "data_points": 24
+      },
+      {
+        "year": 8,
+        "value": 125410,
         "confidence": "medium",
         "data_points": 14
       },
       {
-        "year": 7,
-        "value": 148707,
-        "confidence": "medium",
-        "data_points": 23
-      },
-      {
-        "year": 8,
-        "value": 129177,
-        "confidence": "medium",
-        "data_points": 17
-      },
-      {
         "year": 9,
-        "value": 113675,
+        "value": 110360,
         "confidence": "estimated",
         "data_points": 0
       }

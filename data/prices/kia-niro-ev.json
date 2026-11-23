@@ -1,6 +1,6 @@
 {
   "model_id": "kia-niro-ev",
-  "scraped_at": "2026-11-16T14:04:58.749461+00:00",
+  "scraped_at": "2026-11-23T16:24:09.633144+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -27,7 +27,7 @@
       "total_on_page": 4,
       "price_type": "estimated_transaction",
       "min_price": 223107,
-      "max_price": 246357
+      "max_price": 241707
     },
     "2021": {
       "median_price": 222688,
@@ -38,24 +38,16 @@
       "max_price": 251007
     },
     "2020": {
-      "median_price": 204460,
-      "count": 6,
-      "total_on_page": 6,
-      "price_type": "estimated_transaction",
-      "p5_price": 181350,
-      "p95_price": 296949,
-      "min_price": 181350,
-      "max_price": 296949
+      "median_price": 248356,
+      "count": 2,
+      "total_on_page": 2,
+      "price_type": "estimated_transaction"
     },
     "2019": {
-      "median_price": 167307,
-      "count": 7,
-      "total_on_page": 7,
-      "price_type": "estimated_transaction",
-      "p5_price": 162657,
-      "p95_price": 260307,
-      "min_price": 162657,
-      "max_price": 260307
+      "median_price": 213807,
+      "count": 2,
+      "total_on_page": 2,
+      "price_type": "estimated_transaction"
     }
   },
   "validation": {

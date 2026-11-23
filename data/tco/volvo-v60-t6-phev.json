@@ -1,6 +1,6 @@
 {
   "model_id": "volvo-v60-t6-phev",
-  "calculated_at": "2026-11-16T17:39:16.874923+00:00",
+  "calculated_at": "2026-11-23T19:59:28.080517+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -33,55 +33,55 @@
       },
       {
         "year": 1,
-        "value": 399807,
+        "value": 398970,
         "confidence": "medium",
-        "data_points": 249
+        "data_points": 248
       },
       {
         "year": 2,
-        "value": 333870,
+        "value": 324570,
         "confidence": "medium",
-        "data_points": 240
+        "data_points": 242
       },
       {
         "year": 3,
-        "value": 318385,
+        "value": 315270,
         "confidence": "medium",
-        "data_points": 250
+        "data_points": 242
       },
       {
         "year": 4,
         "value": 278907,
         "confidence": "medium",
-        "data_points": 239
+        "data_points": 247
       },
       {
         "year": 5,
-        "value": 260307,
+        "value": 259470,
         "confidence": "medium",
-        "data_points": 237
+        "data_points": 245
       },
       {
         "year": 6,
         "value": 231570,
         "confidence": "medium",
-        "data_points": 238
+        "data_points": 243
       },
       {
         "year": 7,
-        "value": 211063,
+        "value": 209157,
         "confidence": "medium",
-        "data_points": 234
+        "data_points": 244
       },
       {
         "year": 8,
-        "value": 166470,
+        "value": 167307,
         "confidence": "medium",
-        "data_points": 165
+        "data_points": 176
       },
       {
         "year": 9,
-        "value": 146493,
+        "value": 147230,
         "confidence": "estimated",
         "data_points": 0
       }

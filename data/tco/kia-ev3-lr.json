@@ -1,6 +1,6 @@
 {
   "model_id": "kia-ev3-lr",
-  "calculated_at": "2026-11-16T17:39:16.866103+00:00",
+  "calculated_at": "2026-11-23T19:59:28.063873+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,

@@ -1,6 +1,6 @@
 {
   "model_id": "dacia-sandero-tce",
-  "calculated_at": "2026-11-16T17:39:16.880411+00:00",
+  "calculated_at": "2026-11-23T19:59:28.089533+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -39,9 +39,9 @@
       },
       {
         "year": 2,
-        "value": 148288,
+        "value": 153078,
         "confidence": "medium",
-        "data_points": 40
+        "data_points": 39
       },
       {
         "year": 3,

@@ -1,6 +1,6 @@
 {
   "model_id": "skoda-octavia-tdi",
-  "calculated_at": "2026-11-16T17:39:16.865256+00:00",
+  "calculated_at": "2026-11-23T19:59:28.062608+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -59,13 +59,13 @@
         "year": 5,
         "value": 159831,
         "confidence": "adjusted",
-        "data_points": 16
+        "data_points": 14
       },
       {
         "year": 6,
         "value": 147044,
         "confidence": "adjusted",
-        "data_points": 9
+        "data_points": 7
       },
       {
         "year": 7,

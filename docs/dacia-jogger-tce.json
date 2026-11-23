@@ -1,6 +1,6 @@
 {
   "model_id": "dacia-jogger-tce",
-  "calculated_at": "2026-11-16T17:39:16.861271+00:00",
+  "calculated_at": "2026-11-23T19:59:28.055733+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 265270,
-    "monthly_cost": 5526,
-    "cost_per_mil": 44,
+    "total_cost": 255576,
+    "monthly_cost": 5324,
+    "cost_per_mil": 43,
     "breakdown": {
-      "depreciation": 140630,
+      "depreciation": 130936,
       "fuel": 68820,
       "tax": 22330,
       "insurance": {
@@ -39,43 +39,43 @@
       },
       {
         "year": 2,
-        "value": 183163,
+        "value": 185070,
         "confidence": "medium",
-        "data_points": 8
+        "data_points": 7
       },
       {
         "year": 3,
         "value": 157914,
         "confidence": "medium",
-        "data_points": 9
+        "data_points": 8
       },
       {
         "year": 4,
-        "value": 129270,
-        "confidence": "medium",
-        "data_points": 1
+        "value": 138964,
+        "confidence": "estimated",
+        "data_points": 0
       },
       {
         "year": 5,
-        "value": 113757,
+        "value": 122288,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 6,
-        "value": 100106,
+        "value": 107613,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 88093,
+        "value": 94700,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 77522,
+        "value": 83336,
         "confidence": "estimated",
         "data_points": 0
       }

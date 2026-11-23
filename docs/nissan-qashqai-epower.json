@@ -1,6 +1,6 @@
 {
   "model_id": "nissan-qashqai-epower",
-  "calculated_at": "2026-11-16T17:39:16.883990+00:00",
+  "calculated_at": "2026-11-23T19:59:28.094601+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -33,21 +33,21 @@
       },
       {
         "year": 1,
-        "value": 298902,
+        "value": 300380,
         "confidence": "medium",
-        "data_points": 82
+        "data_points": 87
       },
       {
         "year": 2,
-        "value": 278721,
+        "value": 278070,
         "confidence": "medium",
-        "data_points": 65
+        "data_points": 61
       },
       {
         "year": 3,
         "value": 241707,
         "confidence": "medium",
-        "data_points": 85
+        "data_points": 83
       },
       {
         "year": 4,
@@ -57,25 +57,25 @@
       },
       {
         "year": 5,
-        "value": 176607,
+        "value": 175770,
         "confidence": "medium",
-        "data_points": 21
+        "data_points": 31
       },
       {
         "year": 6,
-        "value": 155414,
+        "value": 154677,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 136764,
+        "value": 136116,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 120352,
+        "value": 119782,
         "confidence": "estimated",
         "data_points": 0
       }

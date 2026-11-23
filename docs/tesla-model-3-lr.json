@@ -1,6 +1,6 @@
 {
   "model_id": "tesla-model-3-lr",
-  "calculated_at": "2026-11-16T17:39:16.858752+00:00",
+  "calculated_at": "2026-11-23T19:59:28.051258+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 372564,
-    "monthly_cost": 7762,
-    "cost_per_mil": 62,
+    "total_cost": 366712,
+    "monthly_cost": 7640,
+    "cost_per_mil": 61,
     "breakdown": {
-      "depreciation": 302638,
+      "depreciation": 296786,
       "fuel": 17496,
       "tax": 1440,
       "insurance": {
@@ -39,43 +39,43 @@
       },
       {
         "year": 2,
-        "value": 399760,
+        "value": 409148,
         "confidence": "medium",
-        "data_points": 54
+        "data_points": 56
       },
       {
         "year": 3,
-        "value": 306807,
+        "value": 310610,
         "confidence": "medium",
         "data_points": 35
       },
       {
         "year": 4,
-        "value": 282262,
-        "confidence": "adjusted",
-        "data_points": 21
+        "value": 288114,
+        "confidence": "medium",
+        "data_points": 23
       },
       {
         "year": 5,
-        "value": 269514,
+        "value": 269560,
         "confidence": "medium",
         "data_points": 66
       },
       {
         "year": 6,
-        "value": 240870,
+        "value": 241707,
         "confidence": "medium",
-        "data_points": 41
+        "data_points": 39
       },
       {
         "year": 7,
-        "value": 227664,
+        "value": 220782,
         "confidence": "medium",
-        "data_points": 36
+        "data_points": 44
       },
       {
         "year": 8,
-        "value": 200344,
+        "value": 194288,
         "confidence": "estimated",
         "data_points": 0
       }

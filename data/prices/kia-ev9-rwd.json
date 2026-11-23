@@ -1,29 +1,29 @@
 {
   "model_id": "kia-ev9-rwd",
-  "scraped_at": "2026-11-16T17:15:00.576420+00:00",
+  "scraped_at": "2026-11-23T19:34:23.535306+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
       "median_price": 743907,
-      "count": 82,
+      "count": 76,
       "total_on_page": 83,
       "price_type": "estimated_transaction",
       "p5_price": 622914,
       "p95_price": 827607,
       "min_price": 584970,
-      "max_price": 923397,
+      "max_price": 891777,
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 640760,
-      "count": 45,
-      "total_on_page": 45,
+      "median_price": 632307,
+      "count": 50,
+      "total_on_page": 48,
       "price_type": "estimated_transaction",
-      "p5_price": 548607,
+      "p5_price": 539214,
       "p95_price": 762507,
-      "min_price": 520614,
+      "min_price": 63249,
       "max_price": 816447,
       "median_mileage_mil": 20240
     },

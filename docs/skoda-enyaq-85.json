@@ -1,6 +1,6 @@
 {
   "model_id": "skoda-enyaq-85",
-  "calculated_at": "2026-11-16T17:39:16.861904+00:00",
+  "calculated_at": "2026-11-23T19:59:28.057168+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 327885,
-    "monthly_cost": 6831,
-    "cost_per_mil": 55,
+    "total_cost": 323328,
+    "monthly_cost": 6736,
+    "cost_per_mil": 54,
     "breakdown": {
-      "depreciation": 265543,
+      "depreciation": 260986,
       "fuel": 20412,
       "tax": 1440,
       "insurance": {
@@ -33,9 +33,9 @@
       },
       {
         "year": 1,
-        "value": 450957,
+        "value": 455049,
         "confidence": "medium",
-        "data_points": 25
+        "data_points": 30
       },
       {
         "year": 2,
@@ -45,15 +45,15 @@
       },
       {
         "year": 3,
-        "value": 367117,
+        "value": 364885,
         "confidence": "medium",
         "data_points": 154
       },
       {
         "year": 4,
-        "value": 339357,
+        "value": 343914,
         "confidence": "medium",
-        "data_points": 33
+        "data_points": 35
       },
       {
         "year": 5,

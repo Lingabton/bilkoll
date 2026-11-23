@@ -1,6 +1,6 @@
 {
   "model_id": "nissan-leaf-52",
-  "scraped_at": "2026-11-16T14:46:44.269816+00:00",
+  "scraped_at": "2026-11-23T17:08:13.741372+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -23,32 +23,32 @@
     "2023": {
       "median_price": 185907,
       "count": 53,
-      "total_on_page": 54,
+      "total_on_page": 53,
       "price_type": "estimated_transaction",
       "p5_price": 162657,
       "p95_price": 240870,
-      "min_price": 158007,
+      "min_price": 156147,
       "max_price": 302250
     },
     "2022": {
       "median_price": 167307,
-      "count": 73,
-      "total_on_page": 77,
+      "count": 72,
+      "total_on_page": 78,
       "price_type": "estimated_transaction",
-      "p5_price": 153357,
+      "p5_price": 151404,
       "p95_price": 231477,
-      "min_price": 147591,
+      "min_price": 143871,
       "max_price": 240777
     },
     "2021": {
-      "median_price": 164610,
-      "count": 30,
+      "median_price": 162698,
+      "count": 26,
       "total_on_page": 31,
       "price_type": "estimated_transaction",
       "p5_price": 130107,
-      "p95_price": 218457,
+      "p95_price": 209064,
       "min_price": 119970,
-      "max_price": 265050
+      "max_price": 218457
     },
     "2020": {
       "median_price": 157821,

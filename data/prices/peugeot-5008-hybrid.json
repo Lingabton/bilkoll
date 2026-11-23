@@ -1,28 +1,28 @@
 {
   "model_id": "peugeot-5008-hybrid",
-  "scraped_at": "2026-11-16T16:26:09.441304+00:00",
+  "scraped_at": "2026-11-23T18:45:13.842208+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
       "median_price": 344007,
-      "count": 120,
-      "total_on_page": 127,
+      "count": 117,
+      "total_on_page": 124,
       "price_type": "estimated_transaction",
-      "p5_price": 314247,
+      "p5_price": 305877,
       "p95_price": 418314,
-      "min_price": 305505,
+      "min_price": 288207,
       "max_price": 511407,
       "median_mileage_mil": 20250
     },
     "2024": {
       "median_price": 269607,
-      "count": 97,
-      "total_on_page": 100,
+      "count": 88,
+      "total_on_page": 92,
       "price_type": "estimated_transaction",
-      "p5_price": 246357,
-      "p95_price": 409107,
+      "p5_price": 241707,
+      "p95_price": 399714,
       "min_price": 228594,
       "max_price": 427614,
       "median_mileage_mil": 20240
@@ -30,7 +30,7 @@
   },
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 97,
+    "min_count_per_year": 88,
     "confidence": "high"
   }
 }

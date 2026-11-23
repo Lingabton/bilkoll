@@ -1,35 +1,36 @@
 {
   "model_id": "toyota-corolla-hybrid",
-  "scraped_at": "2026-11-16T14:09:59.035380+00:00",
+  "scraped_at": "2026-11-23T16:29:44.563882+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 292903,
-      "count": 72,
-      "total_on_page": 69,
+      "median_price": 292857,
+      "count": 70,
+      "total_on_page": 71,
       "price_type": "estimated_transaction",
-      "p5_price": 269607,
+      "p5_price": 259470,
       "p95_price": 335637,
-      "min_price": 255657,
+      "min_price": 255192,
       "max_price": 389670,
       "median_mileage_mil": 20250
     },
     "2024": {
       "median_price": 269607,
-      "count": 131,
-      "total_on_page": 133,
+      "count": 132,
+      "total_on_page": 129,
       "price_type": "estimated_transaction",
       "p5_price": 251007,
       "p95_price": 305970,
       "min_price": 204321,
-      "max_price": 371907
+      "max_price": 371907,
+      "median_mileage_mil": 5450
     },
     "2023": {
-      "median_price": 257493,
-      "count": 66,
-      "total_on_page": 62,
+      "median_price": 259935,
+      "count": 61,
+      "total_on_page": 64,
       "price_type": "estimated_transaction",
       "p5_price": 185990,
       "p95_price": 306807,
@@ -37,49 +38,49 @@
       "max_price": 343170
     },
     "2022": {
-      "median_price": 232383,
-      "count": 43,
-      "total_on_page": 43,
+      "median_price": 233371,
+      "count": 52,
+      "total_on_page": 56,
       "price_type": "estimated_transaction",
-      "p5_price": 175770,
-      "p95_price": 260307,
-      "min_price": 157170,
-      "max_price": 269421
+      "p5_price": 181257,
+      "p95_price": 264957,
+      "min_price": 157635,
+      "max_price": 269607
     },
     "2021": {
-      "median_price": 213807,
-      "count": 54,
-      "total_on_page": 55,
+      "median_price": 222270,
+      "count": 57,
+      "total_on_page": 60,
       "price_type": "estimated_transaction",
-      "p5_price": 148799,
-      "p95_price": 250635,
+      "p5_price": 158007,
+      "p95_price": 251007,
       "min_price": 134757,
       "max_price": 259935
     },
     "2020": {
       "median_price": 203530,
-      "count": 30,
-      "total_on_page": 31,
+      "count": 28,
+      "total_on_page": 34,
       "price_type": "estimated_transaction",
-      "p5_price": 166470,
-      "p95_price": 232407,
+      "p5_price": 125457,
+      "p95_price": 237057,
       "min_price": 116157,
-      "max_price": 232407
+      "max_price": 237057
     },
     "2019": {
-      "median_price": 194788,
-      "count": 40,
-      "total_on_page": 40,
+      "median_price": 195207,
+      "count": 45,
+      "total_on_page": 45,
       "price_type": "estimated_transaction",
-      "p5_price": 167214,
-      "p95_price": 218550,
-      "min_price": 152985,
+      "p5_price": 167307,
+      "p95_price": 223014,
+      "min_price": 157170,
       "max_price": 227757
     }
   },
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 30,
+    "min_count_per_year": 28,
     "confidence": "medium"
   }
 }

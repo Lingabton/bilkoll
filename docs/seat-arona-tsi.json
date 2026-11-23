@@ -1,6 +1,6 @@
 {
   "model_id": "seat-arona-tsi",
-  "calculated_at": "2026-11-16T17:39:16.884362+00:00",
+  "calculated_at": "2026-11-23T19:59:28.095068+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -39,9 +39,9 @@
       },
       {
         "year": 2,
-        "value": 167260,
+        "value": 167307,
         "confidence": "medium",
-        "data_points": 28
+        "data_points": 34
       },
       {
         "year": 3,
@@ -77,7 +77,7 @@
         "year": 8,
         "value": 98008,
         "confidence": "adjusted",
-        "data_points": 8
+        "data_points": 7
       },
       {
         "year": 9,

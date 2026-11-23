@@ -1,6 +1,6 @@
 {
   "model_id": "ford-mustang-mach-e-rwd",
-  "scraped_at": "2026-11-16T15:11:42.045934+00:00",
+  "scraped_at": "2026-11-23T17:31:42.244289+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -33,23 +33,22 @@
       "max_price": 418314
     },
     "2022": {
-      "median_price": 322617,
-      "count": 54,
-      "total_on_page": 57,
+      "median_price": 318432,
+      "count": 56,
+      "total_on_page": 60,
       "price_type": "estimated_transaction",
-      "p5_price": 278907,
+      "p5_price": 295740,
       "p95_price": 371907,
-      "min_price": 264864,
-      "max_price": 464907,
-      "median_mileage_mil": 44
+      "min_price": 278907,
+      "max_price": 371907
     },
     "2021": {
-      "median_price": 304017,
-      "count": 82,
-      "total_on_page": 84,
+      "median_price": 306807,
+      "count": 93,
+      "total_on_page": 86,
       "price_type": "estimated_transaction",
-      "p5_price": 260307,
-      "p95_price": 381207,
+      "p5_price": 259470,
+      "p95_price": 418407,
       "min_price": 33573,
       "max_price": 474207,
       "median_mileage_mil": 20210

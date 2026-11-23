@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-corolla-cross-hybrid",
-  "scraped_at": "2026-11-16T16:28:50.581116+00:00",
+  "scraped_at": "2026-11-23T18:48:03.670517+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -8,9 +8,9 @@
     "2025": {
       "median_price": 357957,
       "count": 70,
-      "total_on_page": 73,
+      "total_on_page": 72,
       "price_type": "estimated_transaction",
-      "p5_price": 302157,
+      "p5_price": 311457,
       "p95_price": 390507,
       "min_price": 288207,
       "max_price": 426870,
@@ -22,24 +22,25 @@
       "total_on_page": 55,
       "price_type": "estimated_transaction",
       "p5_price": 278907,
-      "p95_price": 367257,
+      "p95_price": 366420,
       "min_price": 251007,
       "max_price": 380370
     },
     "2023": {
-      "median_price": 315270,
+      "median_price": 311550,
       "count": 77,
-      "total_on_page": 77,
+      "total_on_page": 78,
       "price_type": "estimated_transaction",
       "p5_price": 287370,
       "p95_price": 339357,
       "min_price": 278070,
-      "max_price": 353307
+      "max_price": 353307,
+      "median_mileage_mil": 5400
     },
     "2022": {
-      "median_price": 316060,
-      "count": 16,
-      "total_on_page": 16,
+      "median_price": 309085,
+      "count": 18,
+      "total_on_page": 18,
       "price_type": "estimated_transaction",
       "p5_price": 269607,
       "p95_price": 352470,
@@ -48,8 +49,8 @@
     }
   },
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 16,
+    "is_monotonic": true,
+    "min_count_per_year": 18,
     "confidence": "medium"
   }
 }

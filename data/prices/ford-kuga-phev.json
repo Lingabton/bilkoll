@@ -1,6 +1,6 @@
 {
   "model_id": "ford-kuga-phev",
-  "scraped_at": "2026-11-16T15:42:53.836366+00:00",
+  "scraped_at": "2026-11-23T18:02:19.455249+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -10,9 +10,9 @@
       "count": 11,
       "total_on_page": 11,
       "price_type": "estimated_transaction",
-      "p5_price": 353214,
+      "p5_price": 348657,
       "p95_price": 464070,
-      "min_price": 353214,
+      "min_price": 348657,
       "max_price": 464070,
       "median_mileage_mil": 20250
     },
@@ -38,11 +38,11 @@
       "max_price": 315270
     },
     "2022": {
-      "median_price": 232407,
+      "median_price": 236964,
       "count": 119,
-      "total_on_page": 121,
+      "total_on_page": 122,
       "price_type": "estimated_transaction",
-      "p5_price": 185907,
+      "p5_price": 193440,
       "p95_price": 278814,
       "min_price": 157077,
       "max_price": 325407
@@ -58,13 +58,13 @@
       "max_price": 353307
     },
     "2020": {
-      "median_price": 191017,
-      "count": 20,
+      "median_price": 195114,
+      "count": 17,
       "total_on_page": 20,
       "price_type": "estimated_transaction",
       "p5_price": 153357,
       "p95_price": 232407,
-      "min_price": 148707,
+      "min_price": 153357,
       "max_price": 232407
     }
   },

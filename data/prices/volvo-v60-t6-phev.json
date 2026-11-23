@@ -1,96 +1,97 @@
 {
   "model_id": "volvo-v60-t6-phev",
-  "scraped_at": "2026-11-16T16:09:00.953360+00:00",
+  "scraped_at": "2026-11-23T18:28:36.357510+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 399807,
-      "count": 249,
-      "total_on_page": 463,
+      "median_price": 398970,
+      "count": 248,
+      "total_on_page": 428,
       "price_type": "estimated_transaction",
       "p5_price": 370605,
-      "p95_price": 426870,
-      "min_price": 297507,
+      "p95_price": 417570,
+      "min_price": 276210,
       "max_price": 504897,
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 333870,
-      "count": 240,
-      "total_on_page": 343,
+      "median_price": 324570,
+      "count": 242,
+      "total_on_page": 368,
       "price_type": "estimated_transaction",
       "p5_price": 278907,
-      "p95_price": 418407,
-      "min_price": 27993,
-      "max_price": 483590,
-      "median_mileage_mil": 20241
+      "p95_price": 390507,
+      "min_price": 232407,
+      "max_price": 464907
     },
     "2023": {
-      "median_price": 318385,
-      "count": 250,
-      "total_on_page": 276,
+      "median_price": 315270,
+      "count": 242,
+      "total_on_page": 288,
       "price_type": "estimated_transaction",
       "p5_price": 232407,
-      "p95_price": 390507,
-      "min_price": 35433,
-      "max_price": 458480
+      "p95_price": 395157,
+      "min_price": 212970,
+      "max_price": 646257
     },
     "2022": {
       "median_price": 278907,
-      "count": 239,
-      "total_on_page": 246,
+      "count": 247,
+      "total_on_page": 260,
       "price_type": "estimated_transaction",
-      "p5_price": 194370,
-      "p95_price": 369200,
-      "min_price": 129270,
-      "max_price": 390507
+      "p5_price": 194835,
+      "p95_price": 371814,
+      "min_price": 31713,
+      "max_price": 395250,
+      "median_mileage_mil": 8
     },
     "2021": {
-      "median_price": 260307,
-      "count": 237,
-      "total_on_page": 280,
+      "median_price": 259470,
+      "count": 245,
+      "total_on_page": 283,
       "price_type": "estimated_transaction",
-      "p5_price": 185999,
-      "p95_price": 316190,
+      "p5_price": 194370,
+      "p95_price": 316107,
       "min_price": 153357,
-      "max_price": 381114
+      "max_price": 367257
     },
     "2020": {
       "median_price": 231570,
-      "count": 238,
-      "total_on_page": 328,
+      "count": 243,
+      "total_on_page": 342,
       "price_type": "estimated_transaction",
       "p5_price": 167307,
-      "p95_price": 296670,
-      "min_price": 37200,
-      "max_price": 306807
+      "p95_price": 291090,
+      "min_price": 129642,
+      "max_price": 325314
     },
     "2019": {
-      "median_price": 211063,
-      "count": 234,
-      "total_on_page": 325,
+      "median_price": 209157,
+      "count": 244,
+      "total_on_page": 331,
       "price_type": "estimated_transaction",
-      "p5_price": 158007,
+      "p5_price": 153450,
       "p95_price": 278907,
-      "min_price": 43710,
-      "max_price": 343170
+      "min_price": 116250,
+      "max_price": 343170,
+      "median_mileage_mil": 5522
     },
     "2018": {
-      "median_price": 166470,
-      "count": 165,
-      "total_on_page": 181,
+      "median_price": 167307,
+      "count": 176,
+      "total_on_page": 184,
       "price_type": "estimated_transaction",
-      "p5_price": 102207,
-      "p95_price": 260307,
-      "min_price": 35433,
+      "p5_price": 102114,
+      "p95_price": 267561,
+      "min_price": 83607,
       "max_price": 1627035
     }
   },
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 165,
+    "min_count_per_year": 176,
     "confidence": "high"
   }
 }

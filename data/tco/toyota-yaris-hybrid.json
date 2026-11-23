@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-yaris-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.866505+00:00",
+  "calculated_at": "2026-11-23T19:59:28.064542+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 171878,
-    "monthly_cost": 3581,
-    "cost_per_mil": 29,
+    "total_cost": 168669,
+    "monthly_cost": 3514,
+    "cost_per_mil": 28,
     "breakdown": {
-      "depreciation": 78602,
+      "depreciation": 75393,
       "fuel": 49950,
       "tax": 10636,
       "insurance": {
@@ -33,49 +33,49 @@
       },
       {
         "year": 1,
-        "value": 231570,
+        "value": 231988,
         "confidence": "medium",
-        "data_points": 225
+        "data_points": 226
       },
       {
         "year": 2,
-        "value": 222270,
+        "value": 223107,
         "confidence": "medium",
-        "data_points": 168
+        "data_points": 167
       },
       {
         "year": 3,
-        "value": 209064,
+        "value": 204507,
         "confidence": "medium",
-        "data_points": 216
+        "data_points": 214
       },
       {
         "year": 4,
-        "value": 201298,
+        "value": 204507,
         "confidence": "medium",
-        "data_points": 82
+        "data_points": 83
       },
       {
         "year": 5,
-        "value": 185907,
+        "value": 185070,
         "confidence": "medium",
-        "data_points": 37
+        "data_points": 39
       },
       {
         "year": 6,
-        "value": 167307,
+        "value": 164563,
         "confidence": "medium",
-        "data_points": 37
+        "data_points": 44
       },
       {
         "year": 7,
-        "value": 147230,
+        "value": 144815,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 129562,
+        "value": 127437,
         "confidence": "estimated",
         "data_points": 0
       }

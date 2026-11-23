@@ -1,6 +1,6 @@
 {
   "model_id": "audi-a6-40tdi",
-  "calculated_at": "2026-11-16T17:39:16.880126+00:00",
+  "calculated_at": "2026-11-23T19:59:28.088908+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -33,9 +33,9 @@
       },
       {
         "year": 1,
-        "value": 399807,
+        "value": 404038,
         "confidence": "medium",
-        "data_points": 57
+        "data_points": 56
       },
       {
         "year": 2,

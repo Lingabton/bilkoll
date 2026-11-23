@@ -1,12 +1,12 @@
 {
   "model_id": "vw-passat-etsi",
-  "scraped_at": "2026-11-16T16:14:43.220256+00:00",
+  "scraped_at": "2026-11-23T18:34:07.064644+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 329638,
+      "median_price": 328290,
       "count": 56,
       "total_on_page": 56,
       "price_type": "estimated_transaction",
@@ -17,9 +17,9 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 311457,
-      "count": 33,
-      "total_on_page": 34,
+      "median_price": 316014,
+      "count": 34,
+      "total_on_page": 33,
       "price_type": "estimated_transaction",
       "p5_price": 269700,
       "p95_price": 432357,
@@ -30,7 +30,7 @@
   },
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 33,
+    "min_count_per_year": 34,
     "confidence": "medium"
   }
 }

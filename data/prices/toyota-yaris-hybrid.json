@@ -1,76 +1,77 @@
 {
   "model_id": "toyota-yaris-hybrid",
-  "scraped_at": "2026-11-16T15:00:13.282066+00:00",
+  "scraped_at": "2026-11-23T17:20:52.846840+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 231570,
-      "count": 225,
-      "total_on_page": 253,
+      "median_price": 231988,
+      "count": 226,
+      "total_on_page": 259,
       "price_type": "estimated_transaction",
-      "p5_price": 209064,
-      "p95_price": 334335,
-      "min_price": 199857,
-      "max_price": 361770,
+      "p5_price": 204507,
+      "p95_price": 325407,
+      "min_price": 204321,
+      "max_price": 352470,
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 222270,
-      "count": 168,
-      "total_on_page": 178,
+      "median_price": 223107,
+      "count": 167,
+      "total_on_page": 177,
       "price_type": "estimated_transaction",
       "p5_price": 190557,
       "p95_price": 446214,
       "min_price": 30783,
-      "max_price": 1115907,
-      "median_mileage_mil": 825
+      "max_price": 575670,
+      "median_mileage_mil": 1062
     },
     "2023": {
-      "median_price": 209064,
-      "count": 216,
-      "total_on_page": 218,
+      "median_price": 204507,
+      "count": 214,
+      "total_on_page": 207,
       "price_type": "estimated_transaction",
-      "p5_price": 165447,
+      "p5_price": 157914,
       "p95_price": 292857,
-      "min_price": 30783,
-      "max_price": 1069407
+      "min_price": 27993,
+      "max_price": 1069407,
+      "median_mileage_mil": 1300
     },
     "2022": {
-      "median_price": 201298,
-      "count": 82,
-      "total_on_page": 83,
+      "median_price": 204507,
+      "count": 83,
+      "total_on_page": 82,
       "price_type": "estimated_transaction",
       "p5_price": 162471,
       "p95_price": 268770,
-      "min_price": 139407,
+      "min_price": 139499,
       "max_price": 381114
     },
     "2021": {
-      "median_price": 185907,
-      "count": 37,
-      "total_on_page": 39,
+      "median_price": 185070,
+      "count": 39,
+      "total_on_page": 42,
       "price_type": "estimated_transaction",
-      "p5_price": 144150,
+      "p5_price": 102300,
       "p95_price": 278814,
-      "min_price": 125457,
+      "min_price": 57283,
       "max_price": 343170
     },
     "2020": {
-      "median_price": 167307,
-      "count": 37,
-      "total_on_page": 38,
+      "median_price": 164563,
+      "count": 44,
+      "total_on_page": 44,
       "price_type": "estimated_transaction",
-      "p5_price": 129270,
+      "p5_price": 125457,
       "p95_price": 358050,
-      "min_price": 129270,
-      "max_price": 380370
+      "min_price": 125457,
+      "max_price": 418500
     }
   },
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 37,
+    "min_count_per_year": 39,
     "confidence": "medium"
   }
 }

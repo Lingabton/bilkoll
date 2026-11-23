@@ -1,6 +1,6 @@
 {
   "model_id": "vw-id3-pro",
-  "calculated_at": "2026-11-16T17:39:16.862526+00:00",
+  "calculated_at": "2026-11-23T19:59:28.058193+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 311513,
-    "monthly_cost": 6490,
-    "cost_per_mil": 52,
+    "total_cost": 316163,
+    "monthly_cost": 6587,
+    "cost_per_mil": 53,
     "breakdown": {
-      "depreciation": 248843,
+      "depreciation": 253493,
       "fuel": 19440,
       "tax": 1440,
       "insurance": {
@@ -33,27 +33,27 @@
       },
       {
         "year": 1,
-        "value": 341635,
+        "value": 339357,
         "confidence": "medium",
-        "data_points": 14
+        "data_points": 15
       },
       {
         "year": 2,
-        "value": 311457,
+        "value": 306807,
         "confidence": "medium",
-        "data_points": 20
+        "data_points": 25
       },
       {
         "year": 3,
         "value": 278070,
         "confidence": "medium",
-        "data_points": 73
+        "data_points": 75
       },
       {
         "year": 4,
-        "value": 255657,
+        "value": 251007,
         "confidence": "medium",
-        "data_points": 15
+        "data_points": 19
       },
       {
         "year": 5,

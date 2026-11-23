@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-ix1-xdrive30",
-  "calculated_at": "2026-11-16T17:39:16.863110+00:00",
+  "calculated_at": "2026-11-23T19:59:28.059138+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 311640,
-    "monthly_cost": 6492,
-    "cost_per_mil": 52,
+    "total_cost": 318678,
+    "monthly_cost": 6639,
+    "cost_per_mil": 53,
     "breakdown": {
-      "depreciation": 245584,
+      "depreciation": 252622,
       "fuel": 19926,
       "tax": 1440,
       "insurance": {
@@ -45,37 +45,37 @@
       },
       {
         "year": 3,
-        "value": 379905,
+        "value": 371907,
         "confidence": "medium",
-        "data_points": 35
+        "data_points": 29
       },
       {
         "year": 4,
-        "value": 334316,
+        "value": 327278,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 5,
-        "value": 294198,
+        "value": 288004,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 6,
-        "value": 258894,
+        "value": 253444,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 227827,
+        "value": 223030,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 200487,
+        "value": 196267,
         "confidence": "estimated",
         "data_points": 0
       }

@@ -1,6 +1,6 @@
 {
   "model_id": "skoda-superb-tsi",
-  "calculated_at": "2026-11-16T17:39:16.885541+00:00",
+  "calculated_at": "2026-11-23T19:59:28.096409+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -35,7 +35,7 @@
         "year": 1,
         "value": 371907,
         "confidence": "medium",
-        "data_points": 52
+        "data_points": 60
       },
       {
         "year": 2,

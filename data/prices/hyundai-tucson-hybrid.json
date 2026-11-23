@@ -1,18 +1,18 @@
 {
   "model_id": "hyundai-tucson-hybrid",
-  "scraped_at": "2026-11-16T15:25:46.855188+00:00",
+  "scraped_at": "2026-11-23T17:45:39.056224+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 390507,
-      "count": 42,
-      "total_on_page": 43,
+      "median_price": 385764,
+      "count": 49,
+      "total_on_page": 52,
       "price_type": "estimated_transaction",
-      "p5_price": 278907,
-      "p95_price": 446307,
-      "min_price": 28830,
+      "p5_price": 33666,
+      "p95_price": 455514,
+      "min_price": 31713,
       "max_price": 538098,
       "median_mileage_mil": 20250
     },
@@ -28,34 +28,34 @@
       "median_mileage_mil": 20240
     },
     "2023": {
-      "median_price": 320757,
-      "count": 11,
-      "total_on_page": 12,
+      "median_price": 332382,
+      "count": 10,
+      "total_on_page": 11,
       "price_type": "estimated_transaction",
       "p5_price": 250635,
-      "p95_price": 1235970,
+      "p95_price": 1394070,
       "min_price": 250635,
-      "max_price": 1235970
+      "max_price": 1394070
     },
     "2022": {
-      "median_price": 260307,
-      "count": 70,
-      "total_on_page": 71,
+      "median_price": 264957,
+      "count": 67,
+      "total_on_page": 68,
       "price_type": "estimated_transaction",
-      "p5_price": 223200,
-      "p95_price": 313317,
-      "min_price": 218457,
-      "max_price": 325407
+      "p5_price": 223107,
+      "p95_price": 306714,
+      "min_price": 218550,
+      "max_price": 316107
     },
     "2021": {
-      "median_price": 246310,
-      "count": 32,
-      "total_on_page": 33,
+      "median_price": 241707,
+      "count": 39,
+      "total_on_page": 41,
       "price_type": "estimated_transaction",
       "p5_price": 195207,
-      "p95_price": 345201,
+      "p95_price": 302157,
       "min_price": 185907,
-      "max_price": 1190214
+      "max_price": 345201
     }
   },
   "validation": {

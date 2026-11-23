@@ -1,6 +1,6 @@
 {
   "model_id": "vw-t-roc-etsi",
-  "scraped_at": "2026-11-16T16:20:28.989747+00:00",
+  "scraped_at": "2026-11-23T18:39:39.582328+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,20 +17,19 @@
       "median_mileage_mil": 20251
     },
     "2024": {
-      "median_price": 259470,
-      "count": 69,
-      "total_on_page": 69,
+      "median_price": 255657,
+      "count": 75,
+      "total_on_page": 71,
       "price_type": "estimated_transaction",
       "p5_price": 237057,
-      "p95_price": 348657,
+      "p95_price": 273420,
       "min_price": 222270,
-      "max_price": 385857,
-      "median_mileage_mil": 20240
+      "max_price": 278070
     },
     "2023": {
       "median_price": 209157,
-      "count": 139,
-      "total_on_page": 141,
+      "count": 137,
+      "total_on_page": 138,
       "price_type": "estimated_transaction",
       "p5_price": 180885,
       "p95_price": 260307,
@@ -49,8 +48,8 @@
     },
     "2021": {
       "median_price": 176607,
-      "count": 25,
-      "total_on_page": 27,
+      "count": 26,
+      "total_on_page": 26,
       "price_type": "estimated_transaction",
       "p5_price": 148614,
       "p95_price": 227757,
@@ -78,8 +77,8 @@
       "max_price": 278907
     },
     "2018": {
-      "median_price": 171585,
-      "count": 29,
+      "median_price": 166470,
+      "count": 27,
       "total_on_page": 30,
       "price_type": "estimated_transaction",
       "p5_price": 110670,

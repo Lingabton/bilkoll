@@ -1,13 +1,13 @@
 {
   "model_id": "volvo-ex90-twin",
-  "scraped_at": "2026-11-16T15:52:29.117811+00:00",
+  "scraped_at": "2026-11-23T18:12:08.136286+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 743907,
-      "count": 67,
+      "median_price": 743535,
+      "count": 61,
       "total_on_page": 69,
       "price_type": "estimated_transaction",
       "p5_price": 696570,
@@ -17,20 +17,20 @@
       "median_mileage_mil": 20251
     },
     "2024": {
-      "median_price": 815982,
-      "count": 10,
-      "total_on_page": 10,
+      "median_price": 734607,
+      "count": 9,
+      "total_on_page": 9,
       "price_type": "estimated_transaction",
       "p5_price": 613335,
       "p95_price": 999657,
       "min_price": 613335,
       "max_price": 999657,
-      "median_mileage_mil": 20241
+      "median_mileage_mil": 20242
     }
   },
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 10,
-    "confidence": "medium"
+    "is_monotonic": true,
+    "min_count_per_year": 9,
+    "confidence": "low"
   }
 }

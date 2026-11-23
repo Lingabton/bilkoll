@@ -1,6 +1,6 @@
 {
   "model_id": "volvo-xc60-b5-bensin",
-  "calculated_at": "2026-11-16T17:39:16.858323+00:00",
+  "calculated_at": "2026-11-23T19:59:28.050627+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 506236,
-    "monthly_cost": 10547,
-    "cost_per_mil": 84,
+    "total_cost": 542778,
+    "monthly_cost": 11308,
+    "cost_per_mil": 90,
     "breakdown": {
-      "depreciation": 364972,
+      "depreciation": 401514,
       "fuel": 83250,
       "tax": 3024,
       "insurance": {
@@ -33,55 +33,55 @@
       },
       {
         "year": 1,
-        "value": 474160,
+        "value": 464814,
         "confidence": "medium",
         "data_points": 250
       },
       {
         "year": 2,
-        "value": 381207,
-        "confidence": "medium",
-        "data_points": 249
-      },
-      {
-        "year": 3,
-        "value": 361770,
+        "value": 371907,
         "confidence": "medium",
         "data_points": 250
       },
       {
-        "year": 4,
-        "value": 353028,
+        "year": 3,
+        "value": 344007,
         "confidence": "medium",
         "data_points": 248
       },
       {
+        "year": 4,
+        "value": 316486,
+        "confidence": "adjusted",
+        "data_points": 243
+      },
+      {
         "year": 5,
-        "value": 308760,
+        "value": 306807,
+        "confidence": "medium",
+        "data_points": 249
+      },
+      {
+        "year": 6,
+        "value": 288114,
         "confidence": "medium",
         "data_points": 247
       },
       {
-        "year": 6,
-        "value": 288207,
-        "confidence": "medium",
-        "data_points": 240
-      },
-      {
         "year": 7,
-        "value": 269514,
+        "value": 269142,
         "confidence": "medium",
-        "data_points": 245
+        "data_points": 241
       },
       {
         "year": 8,
-        "value": 260307,
+        "value": 264957,
         "confidence": "medium",
-        "data_points": 242
+        "data_points": 241
       },
       {
         "year": 9,
-        "value": 229070,
+        "value": 233162,
         "confidence": "estimated",
         "data_points": 0
       }

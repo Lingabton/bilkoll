@@ -1,6 +1,6 @@
 {
   "model_id": "vw-id4-pro",
-  "calculated_at": "2026-11-16T17:39:16.859752+00:00",
+  "calculated_at": "2026-11-23T19:59:28.052812+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 289880,
-    "monthly_cost": 6039,
+    "total_cost": 289963,
+    "monthly_cost": 6041,
     "cost_per_mil": 48,
     "breakdown": {
-      "depreciation": 222810,
+      "depreciation": 222893,
       "fuel": 19440,
       "tax": 1440,
       "insurance": {
@@ -33,25 +33,25 @@
       },
       {
         "year": 1,
-        "value": 450585,
+        "value": 446307,
         "confidence": "medium",
-        "data_points": 35
+        "data_points": 36
       },
       {
         "year": 2,
         "value": 381207,
         "confidence": "medium",
-        "data_points": 69
+        "data_points": 75
       },
       {
         "year": 3,
-        "value": 327350,
+        "value": 325407,
         "confidence": "medium",
         "data_points": 249
       },
       {
         "year": 4,
-        "value": 306890,
+        "value": 306807,
         "confidence": "medium",
         "data_points": 99
       },
@@ -59,7 +59,7 @@
         "year": 5,
         "value": 269514,
         "confidence": "medium",
-        "data_points": 42
+        "data_points": 41
       },
       {
         "year": 6,

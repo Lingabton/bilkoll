@@ -1,6 +1,6 @@
 {
   "model_id": "polestar-4-sm",
-  "calculated_at": "2026-11-16T17:39:16.871527+00:00",
+  "calculated_at": "2026-11-23T19:59:28.075101+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 449756,
-    "monthly_cost": 9370,
+    "total_cost": 448351,
+    "monthly_cost": 9341,
     "cost_per_mil": 75,
     "breakdown": {
-      "depreciation": 370558,
+      "depreciation": 369153,
       "fuel": 18468,
       "tax": 1440,
       "insurance": {
@@ -33,49 +33,49 @@
       },
       {
         "year": 1,
-        "value": 538842,
+        "value": 520707,
         "confidence": "medium",
         "data_points": 88
       },
       {
         "year": 2,
-        "value": 536470,
-        "confidence": "medium",
-        "data_points": 36
+        "value": 479050,
+        "confidence": "adjusted",
+        "data_points": 35
       },
       {
         "year": 3,
-        "value": 472093,
+        "value": 473689,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 4,
-        "value": 415442,
+        "value": 416847,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 5,
-        "value": 365589,
+        "value": 366825,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 6,
-        "value": 321718,
+        "value": 322806,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 283112,
+        "value": 284069,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 249138,
+        "value": 249981,
         "confidence": "estimated",
         "data_points": 0
       }

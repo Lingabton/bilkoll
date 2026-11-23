@@ -1,6 +1,6 @@
 {
   "model_id": "mazda-cx5-mhev",
-  "calculated_at": "2026-11-16T17:39:16.872353+00:00",
+  "calculated_at": "2026-11-23T19:59:28.076456+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -35,11 +35,11 @@
         "year": 1,
         "value": 340308,
         "confidence": "adjusted",
-        "data_points": 4
+        "data_points": 3
       },
       {
         "year": 2,
-        "value": 334929,
+        "value": 326541,
         "confidence": "estimated",
         "data_points": 0
       },
@@ -77,13 +77,13 @@
         "year": 8,
         "value": 195207,
         "confidence": "medium",
-        "data_points": 24
+        "data_points": 25
       },
       {
         "year": 9,
-        "value": 166284,
+        "value": 148707,
         "confidence": "medium",
-        "data_points": 7
+        "data_points": 6
       }
     ]
   },

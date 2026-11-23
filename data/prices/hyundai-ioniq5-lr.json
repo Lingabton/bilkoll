@@ -1,6 +1,6 @@
 {
   "model_id": "hyundai-ioniq5-lr",
-  "scraped_at": "2026-11-16T14:39:03.433504+00:00",
+  "scraped_at": "2026-11-23T17:00:43.028450+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,13 +17,13 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 412455,
-      "count": 12,
-      "total_on_page": 15,
+      "median_price": 407340,
+      "count": 13,
+      "total_on_page": 16,
       "price_type": "estimated_transaction",
-      "p5_price": 324570,
+      "p5_price": 353214,
       "p95_price": 784827,
-      "min_price": 324570,
+      "min_price": 353214,
       "max_price": 784827,
       "median_mileage_mil": 20241
     },

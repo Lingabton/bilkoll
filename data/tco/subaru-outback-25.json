@@ -1,6 +1,6 @@
 {
   "model_id": "subaru-outback-25",
-  "calculated_at": "2026-11-16T17:39:16.876996+00:00",
+  "calculated_at": "2026-11-23T19:59:28.083714+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 309907,
-    "monthly_cost": 6456,
+    "total_cost": 309954,
+    "monthly_cost": 6457,
     "cost_per_mil": 52,
     "breakdown": {
-      "depreciation": 123093,
+      "depreciation": 123140,
       "fuel": 95460,
       "tax": 48664,
       "insurance": {
@@ -35,13 +35,13 @@
         "year": 1,
         "value": 420174,
         "confidence": "medium",
-        "data_points": 77
+        "data_points": 74
       },
       {
         "year": 2,
-        "value": 371907,
+        "value": 380835,
         "confidence": "medium",
-        "data_points": 26
+        "data_points": 25
       },
       {
         "year": 3,
@@ -51,15 +51,15 @@
       },
       {
         "year": 4,
-        "value": 306807,
+        "value": 306760,
         "confidence": "medium",
-        "data_points": 35
+        "data_points": 32
       },
       {
         "year": 5,
         "value": 288207,
         "confidence": "medium",
-        "data_points": 33
+        "data_points": 28
       },
       {
         "year": 6,

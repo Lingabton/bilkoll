@@ -1,6 +1,6 @@
 {
   "model_id": "dacia-sandero-tce",
-  "scraped_at": "2026-11-16T17:09:47.571002+00:00",
+  "scraped_at": "2026-11-23T19:29:00.220374+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,14 +17,14 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 148288,
-      "count": 40,
-      "total_on_page": 40,
+      "median_price": 153078,
+      "count": 39,
+      "total_on_page": 39,
       "price_type": "estimated_transaction",
       "p5_price": 111507,
       "p95_price": 204135,
-      "min_price": 92907,
-      "max_price": 278907,
+      "min_price": 111414,
+      "max_price": 221247,
       "median_mileage_mil": 20240
     },
     "2023": {

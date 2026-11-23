@@ -1,6 +1,6 @@
 {
   "model_id": "mg-mg4-standard",
-  "calculated_at": "2026-11-16T17:39:16.870943+00:00",
+  "calculated_at": "2026-11-23T19:59:28.074200+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -39,7 +39,7 @@
       },
       {
         "year": 2,
-        "value": 256628,
+        "value": 254303,
         "confidence": "medium",
         "data_points": 2
       },

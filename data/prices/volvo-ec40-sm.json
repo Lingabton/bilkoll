@@ -1,6 +1,6 @@
 {
   "model_id": "volvo-ec40-sm",
-  "scraped_at": "2026-11-16T16:13:28.395535+00:00",
+  "scraped_at": "2026-11-23T18:33:02.662345+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -10,9 +10,9 @@
       "count": 5,
       "total_on_page": 5,
       "price_type": "estimated_transaction",
-      "p5_price": 334707,
+      "p5_price": 325407,
       "p95_price": 418314,
-      "min_price": 334707,
+      "min_price": 325407,
       "max_price": 418314
     },
     "2023": {

@@ -1,6 +1,6 @@
 {
   "model_id": "audi-q4-etron-45",
-  "calculated_at": "2026-11-16T17:39:16.869040+00:00",
+  "calculated_at": "2026-11-23T19:59:28.071319+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 387663,
-    "monthly_cost": 8076,
-    "cost_per_mil": 65,
+    "total_cost": 397056,
+    "monthly_cost": 8272,
+    "cost_per_mil": 66,
     "breakdown": {
-      "depreciation": 318393,
+      "depreciation": 327786,
       "fuel": 19440,
       "tax": 1440,
       "insurance": {
@@ -33,27 +33,27 @@
       },
       {
         "year": 1,
-        "value": 464535,
+        "value": 450347,
         "confidence": "medium",
-        "data_points": 3
+        "data_points": 4
       },
       {
         "year": 2,
-        "value": 371907,
+        "value": 381207,
         "confidence": "medium",
         "data_points": 33
       },
       {
         "year": 3,
-        "value": 342235,
+        "value": 334707,
         "confidence": "medium",
-        "data_points": 96
+        "data_points": 104
       },
       {
         "year": 4,
-        "value": 306807,
+        "value": 297414,
         "confidence": "medium",
-        "data_points": 29
+        "data_points": 35
       },
       {
         "year": 5,

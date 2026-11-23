@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-corolla-cross-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.877817+00:00",
+  "calculated_at": "2026-11-23T19:59:28.085009+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 185643,
-    "monthly_cost": 3868,
-    "cost_per_mil": 31,
+    "total_cost": 166606,
+    "monthly_cost": 3471,
+    "cost_per_mil": 28,
     "breakdown": {
-      "depreciation": 71852,
+      "depreciation": 52815,
       "fuel": 57720,
       "tax": 15781,
       "insurance": {
@@ -45,37 +45,37 @@
       },
       {
         "year": 3,
-        "value": 315270,
+        "value": 311550,
         "confidence": "medium",
         "data_points": 77
       },
       {
         "year": 4,
-        "value": 290048,
-        "confidence": "adjusted",
-        "data_points": 16
+        "value": 309085,
+        "confidence": "medium",
+        "data_points": 18
       },
       {
         "year": 5,
-        "value": 278132,
+        "value": 271994,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 6,
-        "value": 244756,
+        "value": 239355,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 215386,
+        "value": 210632,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 189539,
+        "value": 185356,
         "confidence": "estimated",
         "data_points": 0
       }

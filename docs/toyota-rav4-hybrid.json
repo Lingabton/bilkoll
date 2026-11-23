@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-rav4-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.860986+00:00",
+  "calculated_at": "2026-11-23T19:59:28.055162+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 356019,
-    "monthly_cost": 7417,
+    "total_cost": 353694,
+    "monthly_cost": 7369,
     "cost_per_mil": 59,
     "breakdown": {
-      "depreciation": 218768,
+      "depreciation": 216443,
       "fuel": 72150,
       "tax": 19211,
       "insurance": {
@@ -39,43 +39,43 @@
       },
       {
         "year": 2,
-        "value": 399807,
+        "value": 409107,
         "confidence": "medium",
         "data_points": 105
       },
       {
         "year": 3,
-        "value": 385857,
+        "value": 381207,
         "confidence": "medium",
-        "data_points": 187
+        "data_points": 213
       },
       {
         "year": 4,
-        "value": 337032,
+        "value": 339357,
         "confidence": "medium",
-        "data_points": 146
+        "data_points": 165
       },
       {
         "year": 5,
-        "value": 319734,
+        "value": 321687,
         "confidence": "medium",
-        "data_points": 182
+        "data_points": 192
       },
       {
         "year": 6,
-        "value": 302157,
+        "value": 299692,
         "confidence": "medium",
-        "data_points": 182
+        "data_points": 188
       },
       {
         "year": 7,
-        "value": 274768,
+        "value": 269700,
         "confidence": "medium",
-        "data_points": 106
+        "data_points": 109
       },
       {
         "year": 8,
-        "value": 241795,
+        "value": 237336,
         "confidence": "estimated",
         "data_points": 0
       }

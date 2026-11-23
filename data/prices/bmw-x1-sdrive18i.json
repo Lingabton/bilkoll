@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-x1-sdrive18i",
-  "scraped_at": "2026-11-16T17:20:07.750311+00:00",
+  "scraped_at": "2026-11-23T19:39:42.212207+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -16,8 +16,8 @@
       "max_price": 557907
     },
     "2024": {
-      "median_price": 408223,
-      "count": 26,
+      "median_price": 411385,
+      "count": 34,
       "total_on_page": 26,
       "price_type": "estimated_transaction",
       "p5_price": 315270,
@@ -36,14 +36,14 @@
       "max_price": 426870
     },
     "2022": {
-      "median_price": 269514,
-      "count": 35,
-      "total_on_page": 35,
+      "median_price": 264864,
+      "count": 31,
+      "total_on_page": 32,
       "price_type": "estimated_transaction",
       "p5_price": 190650,
-      "p95_price": 316014,
+      "p95_price": 316107,
       "min_price": 185907,
-      "max_price": 382137
+      "max_price": 390600
     }
   },
   "validation": {

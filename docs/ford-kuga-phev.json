@@ -1,6 +1,6 @@
 {
   "model_id": "ford-kuga-phev",
-  "calculated_at": "2026-11-16T17:39:16.872086+00:00",
+  "calculated_at": "2026-11-23T19:59:28.075984+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 388309,
-    "monthly_cost": 8090,
-    "cost_per_mil": 65,
+    "total_cost": 383752,
+    "monthly_cost": 7995,
+    "cost_per_mil": 64,
     "breakdown": {
-      "depreciation": 266593,
+      "depreciation": 262036,
       "fuel": 72150,
       "tax": 3376,
       "insurance": {
@@ -51,7 +51,7 @@
       },
       {
         "year": 4,
-        "value": 232407,
+        "value": 236964,
         "confidence": "medium",
         "data_points": 119
       },
@@ -63,19 +63,19 @@
       },
       {
         "year": 6,
-        "value": 191017,
+        "value": 195114,
         "confidence": "medium",
-        "data_points": 20
+        "data_points": 17
       },
       {
         "year": 7,
-        "value": 168094,
+        "value": 171700,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 147923,
+        "value": 151096,
         "confidence": "estimated",
         "data_points": 0
       }

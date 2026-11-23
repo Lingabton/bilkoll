@@ -1,6 +1,6 @@
 {
   "model_id": "skoda-kodiaq-tsi",
-  "scraped_at": "2026-11-16T15:08:17.182850+00:00",
+  "scraped_at": "2026-11-23T17:28:43.443271+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -8,7 +8,7 @@
     "2025": {
       "median_price": 390507,
       "count": 64,
-      "total_on_page": 64,
+      "total_on_page": 62,
       "price_type": "estimated_transaction",
       "p5_price": 371535,
       "p95_price": 492807,
@@ -27,14 +27,14 @@
       "max_price": 418407
     },
     "2023": {
-      "median_price": 362607,
-      "count": 11,
-      "total_on_page": 12,
+      "median_price": 357957,
+      "count": 10,
+      "total_on_page": 11,
       "price_type": "estimated_transaction",
-      "p5_price": 269607,
-      "p95_price": 389670,
-      "min_price": 269607,
-      "max_price": 389670
+      "p5_price": 311364,
+      "p95_price": 404550,
+      "min_price": 311364,
+      "max_price": 404550
     },
     "2022": {
       "median_price": 324105,
@@ -57,9 +57,9 @@
       "max_price": 330987
     },
     "2020": {
-      "median_price": 268165,
-      "count": 12,
-      "total_on_page": 14,
+      "median_price": 260307,
+      "count": 11,
+      "total_on_page": 13,
       "price_type": "estimated_transaction",
       "p5_price": 176607,
       "p95_price": 316107,
@@ -78,13 +78,13 @@
     },
     "2018": {
       "median_price": 204507,
-      "count": 17,
-      "total_on_page": 17,
+      "count": 18,
+      "total_on_page": 19,
       "price_type": "estimated_transaction",
       "p5_price": 138570,
-      "p95_price": 246357,
+      "p95_price": 260214,
       "min_price": 138570,
-      "max_price": 246357
+      "max_price": 260214
     },
     "2017": {
       "median_price": 167307,

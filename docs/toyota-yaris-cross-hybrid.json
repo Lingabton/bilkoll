@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-yaris-cross-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.862829+00:00",
+  "calculated_at": "2026-11-23T19:59:28.058685+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 244852,
-    "monthly_cost": 5101,
-    "cost_per_mil": 41,
+    "total_cost": 224273,
+    "monthly_cost": 4672,
+    "cost_per_mil": 37,
     "breakdown": {
-      "depreciation": 137262,
+      "depreciation": 116683,
       "fuel": 57720,
       "tax": 13380,
       "insurance": {
@@ -33,49 +33,49 @@
       },
       {
         "year": 1,
-        "value": 297507,
+        "value": 292857,
         "confidence": "medium",
-        "data_points": 52
+        "data_points": 53
       },
       {
         "year": 2,
-        "value": 287370,
+        "value": 278907,
         "confidence": "medium",
-        "data_points": 49
+        "data_points": 47
       },
       {
         "year": 3,
-        "value": 235150,
+        "value": 241614,
         "confidence": "medium",
-        "data_points": 90
+        "data_points": 87
       },
       {
         "year": 4,
-        "value": 216338,
-        "confidence": "adjusted",
-        "data_points": 24
+        "value": 236917,
+        "confidence": "medium",
+        "data_points": 20
       },
       {
         "year": 5,
-        "value": 192882,
+        "value": 218457,
         "confidence": "medium",
-        "data_points": 4
+        "data_points": 7
       },
       {
         "year": 6,
-        "value": 169736,
+        "value": 192242,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 149367,
+        "value": 169173,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 131443,
+        "value": 148872,
         "confidence": "estimated",
         "data_points": 0
       }

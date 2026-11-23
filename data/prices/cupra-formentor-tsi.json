@@ -1,6 +1,6 @@
 {
   "model_id": "cupra-formentor-tsi",
-  "scraped_at": "2026-11-16T15:38:41.624621+00:00",
+  "scraped_at": "2026-11-23T17:57:59.579354+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,19 +17,19 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 260307,
+      "median_price": 257982,
       "count": 52,
-      "total_on_page": 53,
+      "total_on_page": 50,
       "price_type": "estimated_transaction",
-      "p5_price": 237057,
-      "p95_price": 311457,
+      "p5_price": 241707,
+      "p95_price": 302157,
       "min_price": 227757,
       "max_price": 316014
     },
     "2023": {
-      "median_price": 243985,
+      "median_price": 248635,
       "count": 24,
-      "total_on_page": 27,
+      "total_on_page": 26,
       "price_type": "estimated_transaction",
       "p5_price": 223107,
       "p95_price": 295740,
@@ -38,9 +38,9 @@
       "median_mileage_mil": 3390
     },
     "2022": {
-      "median_price": 236220,
-      "count": 15,
-      "total_on_page": 17,
+      "median_price": 234313,
+      "count": 16,
+      "total_on_page": 18,
       "price_type": "estimated_transaction",
       "p5_price": 195207,
       "p95_price": 446307,
@@ -60,7 +60,7 @@
   },
   "validation": {
     "is_monotonic": false,
-    "min_count_per_year": 15,
+    "min_count_per_year": 16,
     "confidence": "medium"
   }
 }

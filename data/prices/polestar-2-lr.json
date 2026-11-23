@@ -1,6 +1,6 @@
 {
   "model_id": "polestar-2-lr",
-  "scraped_at": "2026-11-16T14:43:18.346567+00:00",
+  "scraped_at": "2026-11-23T17:05:01.231593+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,39 +17,39 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 397063,
-      "count": 52,
-      "total_on_page": 56,
+      "median_price": 395064,
+      "count": 63,
+      "total_on_page": 65,
       "price_type": "estimated_transaction",
       "p5_price": 324570,
-      "p95_price": 492714,
+      "p95_price": 483414,
       "min_price": 297507,
       "max_price": 693780,
       "median_mileage_mil": 20243
     },
     "2023": {
-      "median_price": 333870,
+      "median_price": 328745,
       "count": 90,
       "total_on_page": 90,
       "price_type": "estimated_transaction",
-      "p5_price": 268770,
-      "p95_price": 430580,
+      "p5_price": 264864,
+      "p95_price": 427707,
       "min_price": 241707,
       "max_price": 460164
     },
     "2022": {
-      "median_price": 308248,
-      "count": 38,
-      "total_on_page": 38,
+      "median_price": 309690,
+      "count": 41,
+      "total_on_page": 37,
       "price_type": "estimated_transaction",
-      "p5_price": 263190,
-      "p95_price": 394971,
+      "p5_price": 264864,
+      "p95_price": 371907,
       "min_price": 241707,
       "max_price": 396170
     },
     "2021": {
-      "median_price": 302064,
-      "count": 39,
+      "median_price": 304017,
+      "count": 40,
       "total_on_page": 39,
       "price_type": "estimated_transaction",
       "p5_price": 237057,
@@ -58,19 +58,19 @@
       "max_price": 367257
     },
     "2020": {
-      "median_price": 297507,
-      "count": 6,
-      "total_on_page": 6,
+      "median_price": 292857,
+      "count": 7,
+      "total_on_page": 7,
       "price_type": "estimated_transaction",
-      "p5_price": 278070,
+      "p5_price": 287277,
       "p95_price": 319827,
-      "min_price": 278070,
+      "min_price": 287277,
       "max_price": 319827
     }
   },
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 6,
+    "min_count_per_year": 7,
     "confidence": "low"
   }
 }

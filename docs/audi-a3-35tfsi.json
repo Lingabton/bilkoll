@@ -1,6 +1,6 @@
 {
   "model_id": "audi-a3-35tfsi",
-  "calculated_at": "2026-11-16T17:39:16.878697+00:00",
+  "calculated_at": "2026-11-23T19:59:28.086463+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -39,15 +39,15 @@
       },
       {
         "year": 2,
-        "value": 248263,
+        "value": 246357,
         "confidence": "medium",
-        "data_points": 30
+        "data_points": 29
       },
       {
         "year": 3,
-        "value": 231570,
+        "value": 236220,
         "confidence": "medium",
-        "data_points": 158
+        "data_points": 159
       },
       {
         "year": 4,

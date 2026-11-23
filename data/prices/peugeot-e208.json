@@ -1,6 +1,6 @@
 {
   "model_id": "peugeot-e208",
-  "scraped_at": "2026-11-16T14:36:10.432422+00:00",
+  "scraped_at": "2026-11-23T16:57:51.726475+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -23,13 +23,13 @@
       "max_price": 209157
     },
     "2022": {
-      "median_price": 204507,
+      "median_price": 195207,
       "count": 35,
-      "total_on_page": 35,
+      "total_on_page": 38,
       "price_type": "estimated_transaction",
-      "p5_price": 167307,
+      "p5_price": 147870,
       "p95_price": 357957,
-      "min_price": 153357,
+      "min_price": 139407,
       "max_price": 455174,
       "median_mileage_mil": 20220
     },

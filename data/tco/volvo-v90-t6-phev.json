@@ -1,6 +1,6 @@
 {
   "model_id": "volvo-v90-t6-phev",
-  "calculated_at": "2026-11-16T17:39:16.878273+00:00",
+  "calculated_at": "2026-11-23T19:59:28.085792+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 464383,
-    "monthly_cost": 9675,
-    "cost_per_mil": 77,
+    "total_cost": 451270,
+    "monthly_cost": 9401,
+    "cost_per_mil": 75,
     "breakdown": {
-      "depreciation": 327493,
+      "depreciation": 314380,
       "fuel": 77700,
       "tax": 3200,
       "insurance": {
@@ -33,67 +33,67 @@
       },
       {
         "year": 1,
-        "value": 417570,
+        "value": 412920,
         "confidence": "medium",
-        "data_points": 238
+        "data_points": 243
       },
       {
         "year": 2,
-        "value": 361584,
+        "value": 357120,
         "confidence": "medium",
-        "data_points": 245
+        "data_points": 246
       },
       {
         "year": 3,
-        "value": 348564,
+        "value": 352470,
         "confidence": "medium",
-        "data_points": 179
+        "data_points": 186
       },
       {
         "year": 4,
-        "value": 297507,
+        "value": 310620,
         "confidence": "medium",
-        "data_points": 137
+        "data_points": 142
       },
       {
         "year": 5,
-        "value": 278814,
+        "value": 278070,
         "confidence": "medium",
-        "data_points": 121
+        "data_points": 134
       },
       {
         "year": 6,
-        "value": 241335,
+        "value": 241707,
         "confidence": "medium",
-        "data_points": 172
+        "data_points": 174
       },
       {
         "year": 7,
-        "value": 209250,
+        "value": 208785,
         "confidence": "medium",
-        "data_points": 182
+        "data_points": 181
       },
       {
         "year": 8,
         "value": 185907,
         "confidence": "medium",
-        "data_points": 232
+        "data_points": 233
       },
       {
         "year": 9,
-        "value": 176607,
+        "value": 173910,
         "confidence": "medium",
-        "data_points": 151
+        "data_points": 155
       },
       {
         "year": 10,
-        "value": 162478,
+        "value": 159997,
         "confidence": "adjusted",
-        "data_points": 22
+        "data_points": 18
       },
       {
         "year": 11,
-        "value": 149479,
+        "value": 147197,
         "confidence": "estimated",
         "data_points": 0
       }

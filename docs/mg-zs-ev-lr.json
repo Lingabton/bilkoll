@@ -1,6 +1,6 @@
 {
   "model_id": "mg-zs-ev-lr",
-  "calculated_at": "2026-11-16T17:39:16.886297+00:00",
+  "calculated_at": "2026-11-23T19:59:28.097346+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -59,7 +59,7 @@
         "year": 5,
         "value": 139407,
         "confidence": "medium",
-        "data_points": 54
+        "data_points": 57
       },
       {
         "year": 6,

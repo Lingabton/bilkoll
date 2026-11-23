@@ -1,6 +1,6 @@
 {
   "model_id": "hyundai-tucson-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.869915+00:00",
+  "calculated_at": "2026-11-23T19:59:28.072753+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -35,7 +35,7 @@
         "year": 1,
         "value": 303508,
         "confidence": "adjusted",
-        "data_points": 42
+        "data_points": 49
       },
       {
         "year": 2,
@@ -47,35 +47,35 @@
         "year": 3,
         "value": 256888,
         "confidence": "adjusted",
-        "data_points": 11
+        "data_points": 10
       },
       {
         "year": 4,
         "value": 236336,
         "confidence": "adjusted",
-        "data_points": 70
+        "data_points": 67
       },
       {
         "year": 5,
         "value": 217429,
         "confidence": "adjusted",
-        "data_points": 32
+        "data_points": 39
       },
       {
         "year": 6,
-        "value": 216752,
+        "value": 212702,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 190742,
+        "value": 187177,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 167853,
+        "value": 164716,
         "confidence": "estimated",
         "data_points": 0
       }

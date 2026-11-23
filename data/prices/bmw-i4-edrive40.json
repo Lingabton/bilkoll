@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-i4-edrive40",
-  "scraped_at": "2026-11-16T15:51:26.767670+00:00",
+  "scraped_at": "2026-11-23T18:11:04.459903+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,28 +17,28 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 406317,
+      "median_price": 409014,
       "count": 96,
       "total_on_page": 97,
       "price_type": "estimated_transaction",
-      "p5_price": 316107,
-      "p95_price": 520707,
+      "p5_price": 315270,
+      "p95_price": 527300,
       "min_price": 28830,
       "max_price": 567207,
       "median_mileage_mil": 20240
     },
     "2023": {
-      "median_price": 412641,
-      "count": 48,
-      "total_on_page": 48,
+      "median_price": 408497,
+      "count": 42,
+      "total_on_page": 41,
       "price_type": "estimated_transaction",
       "p5_price": 316107,
-      "p95_price": 483414,
+      "p95_price": 464907,
       "min_price": 301971,
-      "max_price": 526370
+      "max_price": 483414
     },
     "2022": {
-      "median_price": 383945,
+      "median_price": 382550,
       "count": 18,
       "total_on_page": 18,
       "price_type": "estimated_transaction",
@@ -49,7 +49,7 @@
     }
   },
   "validation": {
-    "is_monotonic": false,
+    "is_monotonic": true,
     "min_count_per_year": 18,
     "confidence": "medium"
   }

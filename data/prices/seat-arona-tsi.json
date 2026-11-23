@@ -1,6 +1,6 @@
 {
   "model_id": "seat-arona-tsi",
-  "scraped_at": "2026-11-16T17:29:26.181243+00:00",
+  "scraped_at": "2026-11-23T19:49:00.080237+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
@@ -17,25 +17,25 @@
       "median_mileage_mil": 20250
     },
     "2024": {
-      "median_price": 167260,
-      "count": 28,
+      "median_price": 167307,
+      "count": 34,
       "total_on_page": 32,
       "price_type": "estimated_transaction",
       "p5_price": 157077,
-      "p95_price": 194370,
+      "p95_price": 194835,
       "min_price": 157077,
       "max_price": 195207
     },
     "2023": {
       "median_price": 148707,
       "count": 83,
-      "total_on_page": 83,
+      "total_on_page": 79,
       "price_type": "estimated_transaction",
       "p5_price": 139407,
       "p95_price": 161820,
       "min_price": 130107,
       "max_price": 181257,
-      "median_mileage_mil": 1941
+      "median_mileage_mil": 4500
     },
     "2022": {
       "median_price": 166470,
@@ -78,13 +78,13 @@
       "max_price": 153357
     },
     "2018": {
-      "median_price": 120760,
-      "count": 8,
-      "total_on_page": 9,
+      "median_price": 120807,
+      "count": 7,
+      "total_on_page": 8,
       "price_type": "estimated_transaction",
-      "p5_price": 85560,
+      "p5_price": 92814,
       "p95_price": 148707,
-      "min_price": 85560,
+      "min_price": 92814,
       "max_price": 148707
     }
   },

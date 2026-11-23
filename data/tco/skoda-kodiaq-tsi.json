@@ -1,6 +1,6 @@
 {
   "model_id": "skoda-kodiaq-tsi",
-  "calculated_at": "2026-11-16T17:39:16.867460+00:00",
+  "calculated_at": "2026-11-23T19:59:28.065895+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -45,9 +45,9 @@
       },
       {
         "year": 3,
-        "value": 362607,
+        "value": 357957,
         "confidence": "medium",
-        "data_points": 11
+        "data_points": 10
       },
       {
         "year": 4,
@@ -63,9 +63,9 @@
       },
       {
         "year": 6,
-        "value": 268165,
+        "value": 260307,
         "confidence": "medium",
-        "data_points": 12
+        "data_points": 11
       },
       {
         "year": 7,
@@ -77,7 +77,7 @@
         "year": 8,
         "value": 204507,
         "confidence": "medium",
-        "data_points": 17
+        "data_points": 18
       },
       {
         "year": 9,

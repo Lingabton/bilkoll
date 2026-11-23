@@ -1,6 +1,6 @@
 {
   "model_id": "polestar-2-lr",
-  "calculated_at": "2026-11-16T17:39:16.864517+00:00",
+  "calculated_at": "2026-11-23T19:59:28.061356+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 421894,
-    "monthly_cost": 8789,
+    "total_cost": 420452,
+    "monthly_cost": 8759,
     "cost_per_mil": 70,
     "breakdown": {
-      "depreciation": 332752,
+      "depreciation": 331310,
       "fuel": 20412,
       "tax": 1440,
       "insurance": {
@@ -39,43 +39,43 @@
       },
       {
         "year": 2,
-        "value": 397063,
+        "value": 395064,
         "confidence": "medium",
-        "data_points": 52
+        "data_points": 63
       },
       {
         "year": 3,
-        "value": 333870,
+        "value": 328745,
         "confidence": "medium",
         "data_points": 90
       },
       {
         "year": 4,
-        "value": 308248,
+        "value": 309690,
         "confidence": "medium",
-        "data_points": 38
+        "data_points": 41
       },
       {
         "year": 5,
-        "value": 302064,
+        "value": 304017,
         "confidence": "medium",
-        "data_points": 39
+        "data_points": 40
       },
       {
         "year": 6,
-        "value": 297507,
+        "value": 292857,
         "confidence": "medium",
-        "data_points": 6
+        "data_points": 7
       },
       {
         "year": 7,
-        "value": 261806,
+        "value": 257714,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 230389,
+        "value": 226788,
         "confidence": "estimated",
         "data_points": 0
       }

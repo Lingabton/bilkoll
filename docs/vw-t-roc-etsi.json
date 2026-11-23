@@ -1,6 +1,6 @@
 {
   "model_id": "vw-t-roc-etsi",
-  "calculated_at": "2026-11-16T17:39:16.876596+00:00",
+  "calculated_at": "2026-11-23T19:59:28.083046+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -39,15 +39,15 @@
       },
       {
         "year": 2,
-        "value": 259470,
+        "value": 255657,
         "confidence": "medium",
-        "data_points": 69
+        "data_points": 75
       },
       {
         "year": 3,
         "value": 209157,
         "confidence": "medium",
-        "data_points": 139
+        "data_points": 137
       },
       {
         "year": 4,
@@ -59,7 +59,7 @@
         "year": 5,
         "value": 176607,
         "confidence": "medium",
-        "data_points": 25
+        "data_points": 26
       },
       {
         "year": 6,
@@ -77,7 +77,7 @@
         "year": 8,
         "value": 137520,
         "confidence": "adjusted",
-        "data_points": 29
+        "data_points": 27
       },
       {
         "year": 9,

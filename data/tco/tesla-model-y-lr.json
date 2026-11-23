@@ -1,6 +1,6 @@
 {
   "model_id": "tesla-model-y-lr",
-  "calculated_at": "2026-11-16T17:39:16.859111+00:00",
+  "calculated_at": "2026-11-23T19:59:28.051701+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 400300,
-    "monthly_cost": 8340,
+    "total_cost": 402030,
+    "monthly_cost": 8376,
     "cost_per_mil": 67,
     "breakdown": {
-      "depreciation": 306030,
+      "depreciation": 307760,
       "fuel": 19440,
       "tax": 1440,
       "insurance": {
@@ -33,27 +33,27 @@
       },
       {
         "year": 1,
-        "value": 469557,
+        "value": 473737,
         "confidence": "medium",
-        "data_points": 35
+        "data_points": 34
       },
       {
         "year": 2,
-        "value": 406400,
+        "value": 403610,
         "confidence": "medium",
         "data_points": 119
       },
       {
         "year": 3,
-        "value": 359900,
+        "value": 353307,
         "confidence": "medium",
-        "data_points": 249
+        "data_points": 248
       },
       {
         "year": 4,
-        "value": 343960,
+        "value": 342230,
         "confidence": "medium",
-        "data_points": 80
+        "data_points": 77
       },
       {
         "year": 5,

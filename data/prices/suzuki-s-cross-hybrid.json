@@ -1,16 +1,16 @@
 {
   "model_id": "suzuki-s-cross-hybrid",
-  "scraped_at": "2026-11-16T15:46:55.774420+00:00",
+  "scraped_at": "2026-11-23T18:06:35.267508+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 312340,
+      "median_price": 319315,
       "count": 34,
-      "total_on_page": 37,
+      "total_on_page": 34,
       "price_type": "estimated_transaction",
-      "p5_price": 278070,
+      "p5_price": 278907,
       "p95_price": 376708,
       "min_price": 268770,
       "max_price": 376708,
@@ -23,19 +23,20 @@
       "price_type": "estimated_transaction"
     },
     "2023": {
-      "median_price": 250170,
-      "count": 9,
-      "total_on_page": 13,
+      "median_price": 245752,
+      "count": 10,
+      "total_on_page": 11,
       "price_type": "estimated_transaction",
       "p5_price": 176607,
       "p95_price": 278907,
       "min_price": 176607,
-      "max_price": 278907
+      "max_price": 278907,
+      "median_mileage_mil": 1700
     },
     "2022": {
       "median_price": 213807,
-      "count": 8,
-      "total_on_page": 9,
+      "count": 7,
+      "total_on_page": 7,
       "price_type": "estimated_transaction",
       "p5_price": 158007,
       "p95_price": 297507,

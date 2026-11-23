@@ -1,35 +1,35 @@
 {
   "model_id": "peugeot-2008-pt",
-  "scraped_at": "2026-11-16T17:06:00.528706+00:00",
+  "scraped_at": "2026-11-23T19:25:18.925908+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
       "median_price": 241707,
-      "count": 119,
+      "count": 168,
       "total_on_page": 154,
       "price_type": "estimated_transaction",
       "p5_price": 209157,
-      "p95_price": 251007,
+      "p95_price": 260307,
       "min_price": 185907,
-      "max_price": 1153107,
+      "max_price": 278907,
       "median_mileage_mil": 20250
     },
     "2024": {
       "median_price": 209157,
-      "count": 40,
-      "total_on_page": 43,
+      "count": 42,
+      "total_on_page": 47,
       "price_type": "estimated_transaction",
       "p5_price": 176607,
-      "p95_price": 278907,
-      "min_price": 158007,
+      "p95_price": 269607,
+      "min_price": 162657,
       "max_price": 297135,
       "median_mileage_mil": 20240
     },
     "2023": {
-      "median_price": 185907,
-      "count": 68,
+      "median_price": 185814,
+      "count": 71,
       "total_on_page": 70,
       "price_type": "estimated_transaction",
       "p5_price": 158007,
@@ -50,8 +50,8 @@
     },
     "2021": {
       "median_price": 167307,
-      "count": 16,
-      "total_on_page": 18,
+      "count": 19,
+      "total_on_page": 20,
       "price_type": "estimated_transaction",
       "p5_price": 130107,
       "p95_price": 176607,
@@ -59,14 +59,14 @@
       "max_price": 176607
     },
     "2020": {
-      "median_price": 149218,
-      "count": 16,
+      "median_price": 149730,
+      "count": 17,
       "total_on_page": 17,
       "price_type": "estimated_transaction",
-      "p5_price": 114204,
-      "p95_price": 1059735,
-      "min_price": 114204,
-      "max_price": 1059735
+      "p5_price": 111507,
+      "p95_price": 180517,
+      "min_price": 111507,
+      "max_price": 180517
     }
   },
   "validation": {

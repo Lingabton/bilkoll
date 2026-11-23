@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-i4-edrive40",
-  "calculated_at": "2026-11-16T17:39:16.874141+00:00",
+  "calculated_at": "2026-11-23T19:59:28.079263+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 324120,
-    "monthly_cost": 6752,
-    "cost_per_mil": 54,
+    "total_cost": 285476,
+    "monthly_cost": 5947,
+    "cost_per_mil": 48,
     "breakdown": {
-      "depreciation": 255994,
+      "depreciation": 217350,
       "fuel": 17496,
       "tax": 1440,
       "insurance": {
@@ -39,43 +39,43 @@
       },
       {
         "year": 2,
-        "value": 406317,
+        "value": 409014,
         "confidence": "medium",
         "data_points": 96
       },
       {
         "year": 3,
-        "value": 373811,
-        "confidence": "adjusted",
-        "data_points": 48
+        "value": 408497,
+        "confidence": "medium",
+        "data_points": 42
       },
       {
         "year": 4,
-        "value": 343906,
-        "confidence": "adjusted",
+        "value": 382550,
+        "confidence": "medium",
         "data_points": 18
       },
       {
         "year": 5,
-        "value": 337871,
+        "value": 336644,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 6,
-        "value": 297327,
+        "value": 296246,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 7,
-        "value": 261647,
+        "value": 260697,
         "confidence": "estimated",
         "data_points": 0
       },
       {
         "year": 8,
-        "value": 230250,
+        "value": 229413,
         "confidence": "estimated",
         "data_points": 0
       }

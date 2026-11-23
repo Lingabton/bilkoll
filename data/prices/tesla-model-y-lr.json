@@ -1,49 +1,49 @@
 {
   "model_id": "tesla-model-y-lr",
-  "scraped_at": "2026-11-16T13:52:07.011427+00:00",
+  "scraped_at": "2026-11-23T16:11:20.757763+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
   "years": {
     "2025": {
-      "median_price": 469557,
-      "count": 35,
-      "total_on_page": 36,
+      "median_price": 473737,
+      "count": 34,
+      "total_on_page": 39,
       "price_type": "estimated_transaction",
-      "p5_price": 436170,
+      "p5_price": 418407,
       "p95_price": 613614,
       "min_price": 389391,
       "max_price": 622914
     },
     "2024": {
-      "median_price": 406400,
+      "median_price": 403610,
       "count": 119,
       "total_on_page": 119,
       "price_type": "estimated_transaction",
-      "p5_price": 339264,
+      "p5_price": 334521,
       "p95_price": 464907,
       "min_price": 325314,
       "max_price": 1287864
     },
     "2023": {
-      "median_price": 359900,
-      "count": 249,
+      "median_price": 353307,
+      "count": 248,
       "total_on_page": 261,
       "price_type": "estimated_transaction",
       "p5_price": 296670,
-      "p95_price": 422210,
+      "p95_price": 418407,
       "min_price": 274071,
-      "max_price": 446214
+      "max_price": 439880
     },
     "2022": {
-      "median_price": 343960,
-      "count": 80,
+      "median_price": 342230,
+      "count": 77,
       "total_on_page": 81,
       "price_type": "estimated_transaction",
-      "p5_price": 306807,
+      "p5_price": 306714,
       "p95_price": 576507,
       "min_price": 269607,
-      "max_price": 1539150
+      "max_price": 1283214
     },
     "2021": {
       "median_price": 299739,

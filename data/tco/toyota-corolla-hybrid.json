@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-corolla-hybrid",
-  "calculated_at": "2026-11-16T17:39:16.860686+00:00",
+  "calculated_at": "2026-11-23T19:59:28.054629+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 197915,
-    "monthly_cost": 4123,
+    "total_cost": 196927,
+    "monthly_cost": 4103,
     "cost_per_mil": 33,
     "breakdown": {
-      "depreciation": 92517,
+      "depreciation": 91529,
       "fuel": 55500,
       "tax": 12008,
       "insurance": {
@@ -33,49 +33,49 @@
       },
       {
         "year": 1,
-        "value": 292903,
+        "value": 292857,
         "confidence": "medium",
-        "data_points": 72
+        "data_points": 70
       },
       {
         "year": 2,
         "value": 269607,
         "confidence": "medium",
-        "data_points": 131
+        "data_points": 132
       },
       {
         "year": 3,
-        "value": 257493,
+        "value": 259935,
         "confidence": "medium",
-        "data_points": 66
+        "data_points": 61
       },
       {
         "year": 4,
-        "value": 232383,
+        "value": 233371,
         "confidence": "medium",
-        "data_points": 43
+        "data_points": 52
       },
       {
         "year": 5,
-        "value": 213807,
+        "value": 222270,
         "confidence": "medium",
-        "data_points": 54
+        "data_points": 57
       },
       {
         "year": 6,
         "value": 203530,
         "confidence": "medium",
-        "data_points": 30
+        "data_points": 28
       },
       {
         "year": 7,
-        "value": 194788,
+        "value": 195207,
         "confidence": "medium",
-        "data_points": 40
+        "data_points": 45
       },
       {
         "year": 8,
-        "value": 171413,
+        "value": 171782,
         "confidence": "estimated",
         "data_points": 0
       }
