@@ -1,65 +1,13 @@
 {
   "model_id": "vw-id4-pro",
-  "scraped_at": "2026-11-23T16:18:48.001477+00:00",
+  "scraped_at": "2026-11-30T16:47:39.395518+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 446307,
-      "count": 36,
-      "total_on_page": 35,
-      "price_type": "estimated_transaction",
-      "p5_price": 409107,
-      "p95_price": 580227,
-      "min_price": 408270,
-      "max_price": 609801,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 381207,
-      "count": 75,
-      "total_on_page": 73,
-      "price_type": "estimated_transaction",
-      "p5_price": 292671,
-      "p95_price": 429567,
-      "min_price": 278814,
-      "max_price": 455607
-    },
-    "2023": {
-      "median_price": 325407,
-      "count": 249,
-      "total_on_page": 266,
-      "price_type": "estimated_transaction",
-      "p5_price": 267830,
-      "p95_price": 390414,
-      "min_price": 237057,
-      "max_price": 446307
-    },
-    "2022": {
-      "median_price": 306807,
-      "count": 99,
-      "total_on_page": 99,
-      "price_type": "estimated_transaction",
-      "p5_price": 247194,
-      "p95_price": 363630,
-      "min_price": 223107,
-      "max_price": 371814
-    },
-    "2021": {
-      "median_price": 269514,
-      "count": 41,
-      "total_on_page": 46,
-      "price_type": "estimated_transaction",
-      "p5_price": 213714,
-      "p95_price": 350600,
-      "min_price": 185907,
-      "max_price": 525264
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 36,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

@@ -1,36 +1,13 @@
 {
   "model_id": "vw-id7-pro",
-  "scraped_at": "2026-11-23T17:11:41.846691+00:00",
+  "scraped_at": "2026-11-30T17:06:24.832407+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 487785,
-      "count": 127,
-      "total_on_page": 131,
-      "price_type": "estimated_transaction",
-      "p5_price": 445470,
-      "p95_price": 618357,
-      "min_price": 381207,
-      "max_price": 1449870,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 408218,
-      "count": 14,
-      "total_on_page": 14,
-      "price_type": "estimated_transaction",
-      "p5_price": 344007,
-      "p95_price": 632307,
-      "min_price": 344007,
-      "max_price": 632307,
-      "median_mileage_mil": 20240
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 14,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

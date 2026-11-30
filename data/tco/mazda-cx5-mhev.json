@@ -1,6 +1,6 @@
 {
   "model_id": "mazda-cx5-mhev",
-  "calculated_at": "2026-11-23T19:59:28.076456+00:00",
+  "calculated_at": "2026-11-30T17:58:29.088224+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 233338,
-    "monthly_cost": 4861,
-    "cost_per_mil": 39,
+    "total_cost": 158534,
+    "monthly_cost": 3303,
+    "cost_per_mil": 26,
     "breakdown": {
-      "depreciation": 74804,
+      "depreciation": 0,
       "fuel": 79920,
       "tax": 36124,
       "insurance": {
@@ -30,60 +30,6 @@
         "value": 369900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 340308,
-        "confidence": "adjusted",
-        "data_points": 3
-      },
-      {
-        "year": 2,
-        "value": 326541,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 3,
-        "value": 320757,
-        "confidence": "medium",
-        "data_points": 3
-      },
-      {
-        "year": 4,
-        "value": 295096,
-        "confidence": "adjusted",
-        "data_points": 3
-      },
-      {
-        "year": 5,
-        "value": 292438,
-        "confidence": "medium",
-        "data_points": 10
-      },
-      {
-        "year": 6,
-        "value": 250170,
-        "confidence": "medium",
-        "data_points": 5
-      },
-      {
-        "year": 7,
-        "value": 231570,
-        "confidence": "medium",
-        "data_points": 19
-      },
-      {
-        "year": 8,
-        "value": 195207,
-        "confidence": "medium",
-        "data_points": 25
-      },
-      {
-        "year": 9,
-        "value": 148707,
-        "confidence": "medium",
-        "data_points": 6
       }
     ]
   },

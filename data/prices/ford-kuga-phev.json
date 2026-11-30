@@ -1,76 +1,13 @@
 {
   "model_id": "ford-kuga-phev",
-  "scraped_at": "2026-11-23T18:02:19.455249+00:00",
+  "scraped_at": "2026-11-30T17:22:52.436540+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 395064,
-      "count": 11,
-      "total_on_page": 11,
-      "price_type": "estimated_transaction",
-      "p5_price": 348657,
-      "p95_price": 464070,
-      "min_price": 348657,
-      "max_price": 464070,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 287370,
-      "count": 56,
-      "total_on_page": 58,
-      "price_type": "estimated_transaction",
-      "p5_price": 251007,
-      "p95_price": 446307,
-      "min_price": 204507,
-      "max_price": 506292,
-      "median_mileage_mil": 20240
-    },
-    "2023": {
-      "median_price": 251007,
-      "count": 75,
-      "total_on_page": 77,
-      "price_type": "estimated_transaction",
-      "p5_price": 209157,
-      "p95_price": 297507,
-      "min_price": 31713,
-      "max_price": 315270
-    },
-    "2022": {
-      "median_price": 236964,
-      "count": 119,
-      "total_on_page": 122,
-      "price_type": "estimated_transaction",
-      "p5_price": 193440,
-      "p95_price": 278814,
-      "min_price": 157077,
-      "max_price": 325407
-    },
-    "2021": {
-      "median_price": 227757,
-      "count": 70,
-      "total_on_page": 70,
-      "price_type": "estimated_transaction",
-      "p5_price": 185535,
-      "p95_price": 306807,
-      "min_price": 167307,
-      "max_price": 353307
-    },
-    "2020": {
-      "median_price": 195114,
-      "count": 17,
-      "total_on_page": 20,
-      "price_type": "estimated_transaction",
-      "p5_price": 153357,
-      "p95_price": 232407,
-      "min_price": 153357,
-      "max_price": 232407
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 11,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

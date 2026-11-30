@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-x3-phev",
-  "calculated_at": "2026-11-23T19:59:28.095964+00:00",
+  "calculated_at": "2026-11-30T17:58:29.093199+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 443123,
-    "monthly_cost": 9232,
-    "cost_per_mil": 74,
+    "total_cost": 120810,
+    "monthly_cost": 2517,
+    "cost_per_mil": 20,
     "breakdown": {
-      "depreciation": 322313,
+      "depreciation": 0,
       "fuel": 66600,
       "tax": 4520,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 650000,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 604314,
-        "confidence": "medium",
-        "data_points": 89
-      },
-      {
-        "year": 2,
-        "value": 423150,
-        "confidence": "medium",
-        "data_points": 25
-      },
-      {
-        "year": 3,
-        "value": 372372,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 4,
-        "value": 327687,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 5,
-        "value": 288364,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 253761,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 223309,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 196512,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

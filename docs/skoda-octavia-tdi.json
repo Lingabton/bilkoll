@@ -1,6 +1,6 @@
 {
   "model_id": "skoda-octavia-tdi",
-  "calculated_at": "2026-11-23T19:59:28.062608+00:00",
+  "calculated_at": "2026-11-30T17:58:29.085366+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 393886,
-    "monthly_cost": 8206,
-    "cost_per_mil": 66,
+    "total_cost": 136716,
+    "monthly_cost": 2848,
+    "cost_per_mil": 23,
     "breakdown": {
-      "depreciation": 257170,
+      "depreciation": 0,
       "fuel": 61050,
       "tax": 22076,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 430900,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 223107,
-        "confidence": "medium",
-        "data_points": 1
-      },
-      {
-        "year": 2,
-        "value": 205258,
-        "confidence": "adjusted",
-        "data_points": 3
-      },
-      {
-        "year": 3,
-        "value": 188837,
-        "confidence": "adjusted",
-        "data_points": 17
-      },
-      {
-        "year": 4,
-        "value": 173730,
-        "confidence": "adjusted",
-        "data_points": 20
-      },
-      {
-        "year": 5,
-        "value": 159831,
-        "confidence": "adjusted",
-        "data_points": 14
-      },
-      {
-        "year": 6,
-        "value": 147044,
-        "confidence": "adjusted",
-        "data_points": 7
-      },
-      {
-        "year": 7,
-        "value": 135280,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 124457,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

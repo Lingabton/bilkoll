@@ -1,36 +1,13 @@
 {
   "model_id": "mercedes-eqb-250",
-  "scraped_at": "2026-11-23T18:08:57.667755+00:00",
+  "scraped_at": "2026-11-30T17:27:28.326562+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 371070,
-      "count": 1,
-      "total_on_page": 1,
-      "price_type": "estimated_transaction"
-    },
-    "2024": {
-      "median_price": 317120,
-      "count": 3,
-      "total_on_page": 3,
-      "price_type": "estimated_transaction",
-      "min_price": 316107,
-      "max_price": 376371
-    },
-    "2023": {
-      "median_price": 374273,
-      "count": 4,
-      "total_on_page": 4,
-      "price_type": "estimated_transaction",
-      "min_price": 335720,
-      "max_price": 380370
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 1,
+    "is_monotonic": true,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

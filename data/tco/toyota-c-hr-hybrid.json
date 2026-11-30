@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-c-hr-hybrid",
-  "calculated_at": "2026-11-23T19:59:28.090792+00:00",
+  "calculated_at": "2026-11-30T17:58:29.091634+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 243754,
-    "monthly_cost": 5078,
-    "cost_per_mil": 41,
+    "total_cost": 111489,
+    "monthly_cost": 2323,
+    "cost_per_mil": 19,
     "breakdown": {
-      "depreciation": 132265,
+      "depreciation": 0,
       "fuel": 54390,
       "tax": 14409,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 383900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 343170,
-        "confidence": "medium",
-        "data_points": 93
-      },
-      {
-        "year": 2,
-        "value": 324942,
-        "confidence": "medium",
-        "data_points": 77
-      },
-      {
-        "year": 3,
-        "value": 285948,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 4,
-        "value": 251635,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 5,
-        "value": 221438,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 194866,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 171482,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 150904,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "high",
+  "confidence": "low",
   "data_quality_notes": []
 }

@@ -1,65 +1,13 @@
 {
   "model_id": "skoda-enyaq-85",
-  "scraped_at": "2026-11-23T16:47:05.783723+00:00",
+  "scraped_at": "2026-11-30T16:54:32.962785+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 455049,
-      "count": 30,
-      "total_on_page": 27,
-      "price_type": "estimated_transaction",
-      "p5_price": 413757,
-      "p95_price": 492807,
-      "min_price": 408921,
-      "max_price": 506757
-    },
-    "2024": {
-      "median_price": 450724,
-      "count": 18,
-      "total_on_page": 18,
-      "price_type": "estimated_transaction",
-      "p5_price": 371070,
-      "p95_price": 502107,
-      "min_price": 371070,
-      "max_price": 502107
-    },
-    "2023": {
-      "median_price": 364885,
-      "count": 154,
-      "total_on_page": 163,
-      "price_type": "estimated_transaction",
-      "p5_price": 297507,
-      "p95_price": 446307,
-      "min_price": 213900,
-      "max_price": 1264335,
-      "median_mileage_mil": 20230
-    },
-    "2022": {
-      "median_price": 343914,
-      "count": 35,
-      "total_on_page": 37,
-      "price_type": "estimated_transaction",
-      "p5_price": 269607,
-      "p95_price": 383067,
-      "min_price": 213807,
-      "max_price": 399714
-    },
-    "2021": {
-      "median_price": 278855,
-      "count": 18,
-      "total_on_page": 19,
-      "price_type": "estimated_transaction",
-      "p5_price": 236964,
-      "p95_price": 483507,
-      "min_price": 236964,
-      "max_price": 483507
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 18,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

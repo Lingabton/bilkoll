@@ -1,6 +1,6 @@
 {
   "model_id": "kia-sportage-phev",
-  "calculated_at": "2026-11-23T19:59:28.073342+00:00",
+  "calculated_at": "2026-11-30T17:58:29.087239+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 337320,
-    "monthly_cost": 7028,
-    "cost_per_mil": 56,
+    "total_cost": 116580,
+    "monthly_cost": 2429,
+    "cost_per_mil": 19,
     "breakdown": {
-      "depreciation": 220740,
+      "depreciation": 0,
       "fuel": 72150,
       "tax": 3640,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 508900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 381207,
-        "confidence": "medium",
-        "data_points": 131
-      },
-      {
-        "year": 2,
-        "value": 362560,
-        "confidence": "medium",
-        "data_points": 88
-      },
-      {
-        "year": 3,
-        "value": 316107,
-        "confidence": "medium",
-        "data_points": 182
-      },
-      {
-        "year": 4,
-        "value": 288160,
-        "confidence": "medium",
-        "data_points": 102
-      },
-      {
-        "year": 5,
-        "value": 253580,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 223151,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 196372,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 172808,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "high",
+  "confidence": "low",
   "data_quality_notes": []
 }

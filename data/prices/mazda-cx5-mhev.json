@@ -1,91 +1,13 @@
 {
   "model_id": "mazda-cx5-mhev",
-  "scraped_at": "2026-11-23T18:05:15.780581+00:00",
+  "scraped_at": "2026-11-30T17:24:35.982044+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 371070,
-      "count": 3,
-      "total_on_page": 4,
-      "price_type": "estimated_transaction",
-      "min_price": 369954,
-      "max_price": 390135,
-      "median_mileage_mil": 20250
-    },
-    "2023": {
-      "median_price": 320757,
-      "count": 3,
-      "total_on_page": 3,
-      "price_type": "estimated_transaction",
-      "min_price": 278814,
-      "max_price": 325035
-    },
-    "2022": {
-      "median_price": 341124,
-      "count": 3,
-      "total_on_page": 3,
-      "price_type": "estimated_transaction",
-      "min_price": 297507,
-      "max_price": 369024,
-      "median_mileage_mil": 20220
-    },
-    "2021": {
-      "median_price": 292438,
-      "count": 10,
-      "total_on_page": 12,
-      "price_type": "estimated_transaction",
-      "p5_price": 232407,
-      "p95_price": 353307,
-      "min_price": 232407,
-      "max_price": 353307,
-      "median_mileage_mil": 20210
-    },
-    "2020": {
-      "median_price": 250170,
-      "count": 5,
-      "total_on_page": 5,
-      "price_type": "estimated_transaction",
-      "p5_price": 243660,
-      "p95_price": 278907,
-      "min_price": 243660,
-      "max_price": 278907
-    },
-    "2019": {
-      "median_price": 231570,
-      "count": 19,
-      "total_on_page": 21,
-      "price_type": "estimated_transaction",
-      "p5_price": 134385,
-      "p95_price": 260307,
-      "min_price": 134385,
-      "max_price": 260307
-    },
-    "2018": {
-      "median_price": 195207,
-      "count": 25,
-      "total_on_page": 23,
-      "price_type": "estimated_transaction",
-      "p5_price": 153450,
-      "p95_price": 259377,
-      "min_price": 144150,
-      "max_price": 259377
-    },
-    "2017": {
-      "median_price": 148707,
-      "count": 6,
-      "total_on_page": 7,
-      "price_type": "estimated_transaction",
-      "p5_price": 142104,
-      "p95_price": 203670,
-      "min_price": 142104,
-      "max_price": 203670
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 3,
+    "is_monotonic": true,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

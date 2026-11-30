@@ -1,68 +1,13 @@
 {
   "model_id": "skoda-octavia-tdi",
-  "scraped_at": "2026-11-23T17:10:03.660412+00:00",
+  "scraped_at": "2026-11-30T17:06:01.860854+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 223107,
-      "count": 1,
-      "total_on_page": 1,
-      "price_type": "estimated_transaction"
-    },
-    "2024": {
-      "median_price": 325500,
-      "count": 3,
-      "total_on_page": 3,
-      "price_type": "estimated_transaction",
-      "min_price": 264957,
-      "max_price": 362607
-    },
-    "2023": {
-      "median_price": 259191,
-      "count": 17,
-      "total_on_page": 18,
-      "price_type": "estimated_transaction",
-      "p5_price": 171585,
-      "p95_price": 292950,
-      "min_price": 171585,
-      "max_price": 292950
-    },
-    "2022": {
-      "median_price": 204460,
-      "count": 20,
-      "total_on_page": 20,
-      "price_type": "estimated_transaction",
-      "p5_price": 158100,
-      "p95_price": 305970,
-      "min_price": 120900,
-      "max_price": 305970
-    },
-    "2021": {
-      "median_price": 181164,
-      "count": 14,
-      "total_on_page": 16,
-      "price_type": "estimated_transaction",
-      "p5_price": 130107,
-      "p95_price": 223107,
-      "min_price": 130107,
-      "max_price": 223107
-    },
-    "2020": {
-      "median_price": 195207,
-      "count": 7,
-      "total_on_page": 11,
-      "price_type": "estimated_transaction",
-      "p5_price": 167307,
-      "p95_price": 232407,
-      "min_price": 167307,
-      "max_price": 232407
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 1,
+    "is_monotonic": true,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

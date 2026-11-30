@@ -1,6 +1,6 @@
 {
   "model_id": "hyundai-ioniq5-lr",
-  "calculated_at": "2026-11-23T19:59:28.060516+00:00",
+  "calculated_at": "2026-11-30T17:58:29.084799+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 464893,
-    "monthly_cost": 9685,
-    "cost_per_mil": 77,
+    "total_cost": 89470,
+    "monthly_cost": 1864,
+    "cost_per_mil": 15,
     "breakdown": {
-      "depreciation": 375423,
+      "depreciation": 0,
       "fuel": 19440,
       "tax": 1440,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 679900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 547770,
-        "confidence": "medium",
-        "data_points": 10
-      },
-      {
-        "year": 2,
-        "value": 407340,
-        "confidence": "medium",
-        "data_points": 13
-      },
-      {
-        "year": 3,
-        "value": 353214,
-        "confidence": "medium",
-        "data_points": 15
-      },
-      {
-        "year": 4,
-        "value": 304477,
-        "confidence": "medium",
-        "data_points": 10
-      },
-      {
-        "year": 5,
-        "value": 267939,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 235786,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 207492,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 182593,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

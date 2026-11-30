@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-yaris-cross-hybrid",
-  "calculated_at": "2026-11-23T19:59:28.058685+00:00",
+  "calculated_at": "2026-11-30T17:58:29.084267+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 224273,
-    "monthly_cost": 4672,
-    "cost_per_mil": 37,
+    "total_cost": 107590,
+    "monthly_cost": 2241,
+    "cost_per_mil": 18,
     "breakdown": {
-      "depreciation": 116683,
+      "depreciation": 0,
       "fuel": 57720,
       "tax": 13380,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 353600,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 292857,
-        "confidence": "medium",
-        "data_points": 53
-      },
-      {
-        "year": 2,
-        "value": 278907,
-        "confidence": "medium",
-        "data_points": 47
-      },
-      {
-        "year": 3,
-        "value": 241614,
-        "confidence": "medium",
-        "data_points": 87
-      },
-      {
-        "year": 4,
-        "value": 236917,
-        "confidence": "medium",
-        "data_points": 20
-      },
-      {
-        "year": 5,
-        "value": 218457,
-        "confidence": "medium",
-        "data_points": 7
-      },
-      {
-        "year": 6,
-        "value": 192242,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 169173,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 148872,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

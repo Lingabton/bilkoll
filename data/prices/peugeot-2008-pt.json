@@ -1,77 +1,13 @@
 {
   "model_id": "peugeot-2008-pt",
-  "scraped_at": "2026-11-23T19:25:18.925908+00:00",
+  "scraped_at": "2026-11-30T17:43:33.029109+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 241707,
-      "count": 168,
-      "total_on_page": 154,
-      "price_type": "estimated_transaction",
-      "p5_price": 209157,
-      "p95_price": 260307,
-      "min_price": 185907,
-      "max_price": 278907,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 209157,
-      "count": 42,
-      "total_on_page": 47,
-      "price_type": "estimated_transaction",
-      "p5_price": 176607,
-      "p95_price": 269607,
-      "min_price": 162657,
-      "max_price": 297135,
-      "median_mileage_mil": 20240
-    },
-    "2023": {
-      "median_price": 185814,
-      "count": 71,
-      "total_on_page": 70,
-      "price_type": "estimated_transaction",
-      "p5_price": 158007,
-      "p95_price": 223107,
-      "min_price": 119784,
-      "max_price": 232407
-    },
-    "2022": {
-      "median_price": 167307,
-      "count": 15,
-      "total_on_page": 15,
-      "price_type": "estimated_transaction",
-      "p5_price": 148799,
-      "p95_price": 331540,
-      "min_price": 148799,
-      "max_price": 331540,
-      "median_mileage_mil": 20220
-    },
-    "2021": {
-      "median_price": 167307,
-      "count": 19,
-      "total_on_page": 20,
-      "price_type": "estimated_transaction",
-      "p5_price": 130107,
-      "p95_price": 176607,
-      "min_price": 130107,
-      "max_price": 176607
-    },
-    "2020": {
-      "median_price": 149730,
-      "count": 17,
-      "total_on_page": 17,
-      "price_type": "estimated_transaction",
-      "p5_price": 111507,
-      "p95_price": 180517,
-      "min_price": 111507,
-      "max_price": 180517
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 15,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model_id": "volvo-ex90-twin",
-  "calculated_at": "2026-11-23T19:59:28.079880+00:00",
+  "calculated_at": "2026-11-30T17:58:29.089143+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 514435,
-    "monthly_cost": 10717,
-    "cost_per_mil": 86,
+    "total_cost": 86314,
+    "monthly_cost": 1798,
+    "cost_per_mil": 14,
     "breakdown": {
-      "depreciation": 428121,
+      "depreciation": 0,
       "fuel": 21384,
       "tax": 1440,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 997000,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 743535,
-        "confidence": "medium",
-        "data_points": 61
-      },
-      {
-        "year": 2,
-        "value": 734607,
-        "confidence": "medium",
-        "data_points": 9
-      },
-      {
-        "year": 3,
-        "value": 646454,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 4,
-        "value": 568879,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 5,
-        "value": 500614,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 440540,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 387675,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 341154,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

@@ -1,6 +1,6 @@
 {
   "model_id": "hyundai-kona-ev",
-  "calculated_at": "2026-11-23T19:59:28.057706+00:00",
+  "calculated_at": "2026-11-30T17:58:29.084029+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 305714,
-    "monthly_cost": 6369,
-    "cost_per_mil": 51,
+    "total_cost": 67854,
+    "monthly_cost": 1414,
+    "cost_per_mil": 11,
     "breakdown": {
-      "depreciation": 237860,
+      "depreciation": 0,
       "fuel": 16524,
       "tax": 1440,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 449900,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 392227,
-        "confidence": "medium",
-        "data_points": 8
-      },
-      {
-        "year": 2,
-        "value": 306807,
-        "confidence": "medium",
-        "data_points": 9
-      },
-      {
-        "year": 3,
-        "value": 282262,
-        "confidence": "adjusted",
-        "data_points": 5
-      },
-      {
-        "year": 4,
-        "value": 212040,
-        "confidence": "medium",
-        "data_points": 9
-      },
-      {
-        "year": 5,
-        "value": 200782,
-        "confidence": "medium",
-        "data_points": 4
-      },
-      {
-        "year": 6,
-        "value": 183623,
-        "confidence": "medium",
-        "data_points": 6
-      },
-      {
-        "year": 7,
-        "value": 168933,
-        "confidence": "adjusted",
-        "data_points": 1
-      },
-      {
-        "year": 8,
-        "value": 155418,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

@@ -1,67 +1,13 @@
 {
   "model_id": "subaru-outback-25",
-  "scraped_at": "2026-11-23T18:43:02.866760+00:00",
+  "scraped_at": "2026-11-30T17:35:30.686289+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 420174,
-      "count": 74,
-      "total_on_page": 83,
-      "price_type": "estimated_transaction",
-      "p5_price": 353307,
-      "p95_price": 459234,
-      "min_price": 45477,
-      "max_price": 469613,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 380835,
-      "count": 25,
-      "total_on_page": 29,
-      "price_type": "estimated_transaction",
-      "p5_price": 330057,
-      "p95_price": 418407,
-      "min_price": 330057,
-      "max_price": 427707
-    },
-    "2023": {
-      "median_price": 334707,
-      "count": 52,
-      "total_on_page": 52,
-      "price_type": "estimated_transaction",
-      "p5_price": 278907,
-      "p95_price": 404457,
-      "min_price": 250170,
-      "max_price": 437007,
-      "median_mileage_mil": 20230
-    },
-    "2022": {
-      "median_price": 306760,
-      "count": 32,
-      "total_on_page": 35,
-      "price_type": "estimated_transaction",
-      "p5_price": 260307,
-      "p95_price": 371070,
-      "min_price": 259005,
-      "max_price": 409107,
-      "median_mileage_mil": 20220
-    },
-    "2021": {
-      "median_price": 288207,
-      "count": 28,
-      "total_on_page": 33,
-      "price_type": "estimated_transaction",
-      "p5_price": 266631,
-      "p95_price": 355167,
-      "min_price": 251007,
-      "max_price": 443424
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 25,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

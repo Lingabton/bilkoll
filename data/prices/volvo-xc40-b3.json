@@ -1,96 +1,13 @@
 {
   "model_id": "volvo-xc40-b3",
-  "scraped_at": "2026-11-23T17:42:47.260702+00:00",
+  "scraped_at": "2026-11-30T17:16:21.801699+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 348657,
-      "count": 177,
-      "total_on_page": 238,
-      "price_type": "estimated_transaction",
-      "p5_price": 324570,
-      "p95_price": 390507,
-      "min_price": 315270,
-      "max_price": 404457,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 325314,
-      "count": 63,
-      "total_on_page": 73,
-      "price_type": "estimated_transaction",
-      "p5_price": 288207,
-      "p95_price": 371070,
-      "min_price": 260307,
-      "max_price": 390507
-    },
-    "2023": {
-      "median_price": 325407,
-      "count": 46,
-      "total_on_page": 47,
-      "price_type": "estimated_transaction",
-      "p5_price": 259935,
-      "p95_price": 371070,
-      "min_price": 232407,
-      "max_price": 390321
-    },
-    "2022": {
-      "median_price": 287370,
-      "count": 92,
-      "total_on_page": 103,
-      "price_type": "estimated_transaction",
-      "p5_price": 231570,
-      "p95_price": 357864,
-      "min_price": 182280,
-      "max_price": 381300,
-      "median_mileage_mil": 20220
-    },
-    "2021": {
-      "median_price": 269607,
-      "count": 143,
-      "total_on_page": 149,
-      "price_type": "estimated_transaction",
-      "p5_price": 218364,
-      "p95_price": 325407,
-      "min_price": 195207,
-      "max_price": 344007
-    },
-    "2020": {
-      "median_price": 259005,
-      "count": 73,
-      "total_on_page": 71,
-      "price_type": "estimated_transaction",
-      "p5_price": 185907,
-      "p95_price": 325035,
-      "min_price": 157914,
-      "max_price": 339357
-    },
-    "2019": {
-      "median_price": 240870,
-      "count": 42,
-      "total_on_page": 41,
-      "price_type": "estimated_transaction",
-      "p5_price": 195114,
-      "p95_price": 311457,
-      "min_price": 167214,
-      "max_price": 330057
-    },
-    "2018": {
-      "median_price": 236964,
-      "count": 23,
-      "total_on_page": 23,
-      "price_type": "estimated_transaction",
-      "p5_price": 175770,
-      "p95_price": 296577,
-      "min_price": 157914,
-      "max_price": 323547
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 23,
-    "confidence": "medium"
+    "is_monotonic": true,
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

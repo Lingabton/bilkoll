@@ -1,60 +1,13 @@
 {
   "model_id": "audi-q4-etron-45",
-  "scraped_at": "2026-11-23T17:35:27.143231+00:00",
+  "scraped_at": "2026-11-30T17:14:49.939594+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 450347,
-      "count": 4,
-      "total_on_page": 4,
-      "price_type": "estimated_transaction",
-      "min_price": 417105,
-      "max_price": 501270
-    },
-    "2024": {
-      "median_price": 381207,
-      "count": 33,
-      "total_on_page": 41,
-      "price_type": "estimated_transaction",
-      "p5_price": 260307,
-      "p95_price": 482670,
-      "min_price": 260307,
-      "max_price": 548607
-    },
-    "2023": {
-      "median_price": 334707,
-      "count": 104,
-      "total_on_page": 105,
-      "price_type": "estimated_transaction",
-      "p5_price": 264957,
-      "p95_price": 426870,
-      "min_price": 185999,
-      "max_price": 492435
-    },
-    "2022": {
-      "median_price": 297414,
-      "count": 35,
-      "total_on_page": 35,
-      "price_type": "estimated_transaction",
-      "p5_price": 250170,
-      "p95_price": 376557,
-      "min_price": 232314,
-      "max_price": 381114
-    },
-    "2021": {
-      "median_price": 267840,
-      "count": 3,
-      "total_on_page": 3,
-      "price_type": "estimated_transaction",
-      "min_price": 255285,
-      "max_price": 297507
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 3,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

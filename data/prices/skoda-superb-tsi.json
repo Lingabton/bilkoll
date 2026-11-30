@@ -1,35 +1,13 @@
 {
   "model_id": "skoda-superb-tsi",
-  "scraped_at": "2026-11-23T19:54:54.032517+00:00",
+  "scraped_at": "2026-11-30T17:56:11.054113+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 371907,
-      "count": 60,
-      "total_on_page": 60,
-      "price_type": "estimated_transaction",
-      "p5_price": 352470,
-      "p95_price": 455607,
-      "min_price": 334707,
-      "max_price": 478857,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 353307,
-      "count": 19,
-      "total_on_page": 20,
-      "price_type": "estimated_transaction",
-      "p5_price": 246264,
-      "p95_price": 504897,
-      "min_price": 246264,
-      "max_price": 504897
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 19,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

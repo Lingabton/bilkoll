@@ -1,6 +1,6 @@
 {
   "model_id": "audi-q3-35tfsi",
-  "calculated_at": "2026-11-23T19:59:28.095519+00:00",
+  "calculated_at": "2026-11-30T17:58:29.093063+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 317950,
-    "monthly_cost": 6624,
-    "cost_per_mil": 53,
+    "total_cost": 147420,
+    "monthly_cost": 3071,
+    "cost_per_mil": 25,
     "breakdown": {
-      "depreciation": 170530,
+      "depreciation": 0,
       "fuel": 68820,
       "tax": 26510,
       "insurance": {
@@ -29,60 +29,6 @@
         "year": 0,
         "value": 430000,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 301320,
-        "confidence": "medium",
-        "data_points": 86
-      },
-      {
-        "year": 2,
-        "value": 288207,
-        "confidence": "medium",
-        "data_points": 17
-      },
-      {
-        "year": 3,
-        "value": 266352,
-        "confidence": "medium",
-        "data_points": 40
-      },
-      {
-        "year": 4,
-        "value": 259470,
-        "confidence": "medium",
-        "data_points": 10
-      },
-      {
-        "year": 5,
-        "value": 254820,
-        "confidence": "medium",
-        "data_points": 13
-      },
-      {
-        "year": 6,
-        "value": 246450,
-        "confidence": "medium",
-        "data_points": 19
-      },
-      {
-        "year": 7,
-        "value": 223107,
-        "confidence": "medium",
-        "data_points": 31
-      },
-      {
-        "year": 8,
-        "value": 194370,
-        "confidence": "medium",
-        "data_points": 3
-      },
-      {
-        "year": 9,
-        "value": 171045,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

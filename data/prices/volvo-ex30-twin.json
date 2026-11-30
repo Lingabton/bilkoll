@@ -1,35 +1,13 @@
 {
   "model_id": "volvo-ex30-twin",
-  "scraped_at": "2026-11-23T16:43:47.499695+00:00",
+  "scraped_at": "2026-11-30T16:53:35.544877+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 376185,
-      "count": 103,
-      "total_on_page": 104,
-      "price_type": "estimated_transaction",
-      "p5_price": 343635,
-      "p95_price": 455235,
-      "min_price": 316107,
-      "max_price": 494760,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 339357,
-      "count": 75,
-      "total_on_page": 75,
-      "price_type": "estimated_transaction",
-      "p5_price": 306435,
-      "p95_price": 388740,
-      "min_price": 297507,
-      "max_price": 404550
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 75,
-    "confidence": "high"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

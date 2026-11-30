@@ -1,54 +1,13 @@
 {
   "model_id": "bmw-x1-sdrive18i",
-  "scraped_at": "2026-11-23T19:39:42.212207+00:00",
+  "scraped_at": "2026-11-30T17:50:03.453517+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 431799,
-      "count": 38,
-      "total_on_page": 38,
-      "price_type": "estimated_transaction",
-      "p5_price": 362607,
-      "p95_price": 511314,
-      "min_price": 352470,
-      "max_price": 557907
-    },
-    "2024": {
-      "median_price": 411385,
-      "count": 34,
-      "total_on_page": 26,
-      "price_type": "estimated_transaction",
-      "p5_price": 315270,
-      "p95_price": 446307,
-      "min_price": 296670,
-      "max_price": 454770
-    },
-    "2023": {
-      "median_price": 362607,
-      "count": 23,
-      "total_on_page": 23,
-      "price_type": "estimated_transaction",
-      "p5_price": 316107,
-      "p95_price": 422964,
-      "min_price": 315270,
-      "max_price": 426870
-    },
-    "2022": {
-      "median_price": 264864,
-      "count": 31,
-      "total_on_page": 32,
-      "price_type": "estimated_transaction",
-      "p5_price": 190650,
-      "p95_price": 316107,
-      "min_price": 185907,
-      "max_price": 390600
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 23,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model_id": "bmw-ix1-xdrive30",
-  "calculated_at": "2026-11-23T19:59:28.059138+00:00",
+  "calculated_at": "2026-11-30T17:58:29.084396+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 318678,
-    "monthly_cost": 6639,
-    "cost_per_mil": 53,
+    "total_cost": 66056,
+    "monthly_cost": 1376,
+    "cost_per_mil": 11,
     "breakdown": {
-      "depreciation": 252622,
+      "depreciation": 0,
       "fuel": 19926,
       "tax": 1440,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 579900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 469045,
-        "confidence": "medium",
-        "data_points": 12
-      },
-      {
-        "year": 2,
-        "value": 408688,
-        "confidence": "medium",
-        "data_points": 28
-      },
-      {
-        "year": 3,
-        "value": 371907,
-        "confidence": "medium",
-        "data_points": 29
-      },
-      {
-        "year": 4,
-        "value": 327278,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 5,
-        "value": 288004,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 253444,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 223030,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 196267,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

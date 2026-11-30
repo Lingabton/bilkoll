@@ -1,6 +1,6 @@
 {
   "model_id": "seat-arona-tsi",
-  "calculated_at": "2026-11-23T19:59:28.095068+00:00",
+  "calculated_at": "2026-11-30T17:58:29.092929+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 260316,
-    "monthly_cost": 5423,
-    "cost_per_mil": 43,
+    "total_cost": 117226,
+    "monthly_cost": 2442,
+    "cost_per_mil": 20,
     "breakdown": {
-      "depreciation": 143090,
+      "depreciation": 0,
       "fuel": 62160,
       "tax": 21076,
       "insurance": {
@@ -29,60 +29,6 @@
         "year": 0,
         "value": 279900,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 176607,
-        "confidence": "medium",
-        "data_points": 47
-      },
-      {
-        "year": 2,
-        "value": 167307,
-        "confidence": "medium",
-        "data_points": 34
-      },
-      {
-        "year": 3,
-        "value": 148707,
-        "confidence": "medium",
-        "data_points": 83
-      },
-      {
-        "year": 4,
-        "value": 136810,
-        "confidence": "adjusted",
-        "data_points": 5
-      },
-      {
-        "year": 5,
-        "value": 125865,
-        "confidence": "adjusted",
-        "data_points": 12
-      },
-      {
-        "year": 6,
-        "value": 115795,
-        "confidence": "adjusted",
-        "data_points": 11
-      },
-      {
-        "year": 7,
-        "value": 106531,
-        "confidence": "adjusted",
-        "data_points": 12
-      },
-      {
-        "year": 8,
-        "value": 98008,
-        "confidence": "adjusted",
-        "data_points": 7
-      },
-      {
-        "year": 9,
-        "value": 90167,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

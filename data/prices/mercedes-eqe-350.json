@@ -1,45 +1,13 @@
 {
   "model_id": "mercedes-eqe-350",
-  "scraped_at": "2026-11-23T19:35:16.209662+00:00",
+  "scraped_at": "2026-11-30T17:46:59.705909+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 779246,
-      "count": 4,
-      "total_on_page": 4,
-      "price_type": "estimated_transaction",
-      "min_price": 747394,
-      "max_price": 828955,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 453835,
-      "count": 2,
-      "total_on_page": 2,
-      "price_type": "estimated_transaction"
-    },
-    "2023": {
-      "median_price": 436170,
-      "count": 7,
-      "total_on_page": 7,
-      "price_type": "estimated_transaction",
-      "p5_price": 371060,
-      "p95_price": 734700,
-      "min_price": 371060,
-      "max_price": 734700
-    },
-    "2022": {
-      "median_price": 487320,
-      "count": 2,
-      "total_on_page": 2,
-      "price_type": "estimated_transaction"
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 2,
+    "is_monotonic": true,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

@@ -1,76 +1,13 @@
 {
   "model_id": "polestar-2-lr",
-  "scraped_at": "2026-11-23T17:05:01.231593+00:00",
+  "scraped_at": "2026-11-30T17:03:32.680180+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 469557,
-      "count": 18,
-      "total_on_page": 18,
-      "price_type": "estimated_transaction",
-      "p5_price": 427707,
-      "p95_price": 693780,
-      "min_price": 427707,
-      "max_price": 693780,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 395064,
-      "count": 63,
-      "total_on_page": 65,
-      "price_type": "estimated_transaction",
-      "p5_price": 324570,
-      "p95_price": 483414,
-      "min_price": 297507,
-      "max_price": 693780,
-      "median_mileage_mil": 20243
-    },
-    "2023": {
-      "median_price": 328745,
-      "count": 90,
-      "total_on_page": 90,
-      "price_type": "estimated_transaction",
-      "p5_price": 264864,
-      "p95_price": 427707,
-      "min_price": 241707,
-      "max_price": 460164
-    },
-    "2022": {
-      "median_price": 309690,
-      "count": 41,
-      "total_on_page": 37,
-      "price_type": "estimated_transaction",
-      "p5_price": 264864,
-      "p95_price": 371907,
-      "min_price": 241707,
-      "max_price": 396170
-    },
-    "2021": {
-      "median_price": 304017,
-      "count": 40,
-      "total_on_page": 39,
-      "price_type": "estimated_transaction",
-      "p5_price": 237057,
-      "p95_price": 348657,
-      "min_price": 237057,
-      "max_price": 367257
-    },
-    "2020": {
-      "median_price": 292857,
-      "count": 7,
-      "total_on_page": 7,
-      "price_type": "estimated_transaction",
-      "p5_price": 287277,
-      "p95_price": 319827,
-      "min_price": 287277,
-      "max_price": 319827
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 7,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

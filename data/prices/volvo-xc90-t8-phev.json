@@ -1,127 +1,13 @@
 {
   "model_id": "volvo-xc90-t8-phev",
-  "scraped_at": "2026-11-23T19:21:41.492287+00:00",
+  "scraped_at": "2026-11-30T17:42:24.149541+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 705870,
-      "count": 185,
-      "total_on_page": 179,
-      "price_type": "estimated_transaction",
-      "p5_price": 632307,
-      "p95_price": 910470,
-      "min_price": 584040,
-      "max_price": 1018908,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 613335,
-      "count": 181,
-      "total_on_page": 185,
-      "price_type": "estimated_transaction",
-      "p5_price": 529170,
-      "p95_price": 720657,
-      "min_price": 483507,
-      "max_price": 790407,
-      "median_mileage_mil": 2300
-    },
-    "2023": {
-      "median_price": 557907,
-      "count": 147,
-      "total_on_page": 148,
-      "price_type": "estimated_transaction",
-      "p5_price": 455607,
-      "p95_price": 641514,
-      "min_price": 408735,
-      "max_price": 697407,
-      "median_mileage_mil": 2700
-    },
-    "2022": {
-      "median_price": 496992,
-      "count": 120,
-      "total_on_page": 122,
-      "price_type": "estimated_transaction",
-      "p5_price": 399807,
-      "p95_price": 571950,
-      "min_price": 31713,
-      "max_price": 641607
-    },
-    "2021": {
-      "median_price": 439880,
-      "count": 119,
-      "total_on_page": 119,
-      "price_type": "estimated_transaction",
-      "p5_price": 376650,
-      "p95_price": 502107,
-      "min_price": 362514,
-      "max_price": 585807
-    },
-    "2020": {
-      "median_price": 406363,
-      "count": 118,
-      "total_on_page": 122,
-      "price_type": "estimated_transaction",
-      "p5_price": 325407,
-      "p95_price": 483507,
-      "min_price": 278907,
-      "max_price": 576507
-    },
-    "2019": {
-      "median_price": 371070,
-      "count": 86,
-      "total_on_page": 81,
-      "price_type": "estimated_transaction",
-      "p5_price": 278814,
-      "p95_price": 455607,
-      "min_price": 29853,
-      "max_price": 492621
-    },
-    "2018": {
-      "median_price": 334614,
-      "count": 59,
-      "total_on_page": 62,
-      "price_type": "estimated_transaction",
-      "p5_price": 232500,
-      "p95_price": 445470,
-      "min_price": 166470,
-      "max_price": 464907
-    },
-    "2017": {
-      "median_price": 278907,
-      "count": 102,
-      "total_on_page": 101,
-      "price_type": "estimated_transaction",
-      "p5_price": 213807,
-      "p95_price": 409107,
-      "min_price": 204507,
-      "max_price": 502107
-    },
-    "2016": {
-      "median_price": 292950,
-      "count": 109,
-      "total_on_page": 115,
-      "price_type": "estimated_transaction",
-      "p5_price": 204507,
-      "p95_price": 399807,
-      "min_price": 158007,
-      "max_price": 445470
-    },
-    "2015": {
-      "median_price": 278070,
-      "count": 23,
-      "total_on_page": 23,
-      "price_type": "estimated_transaction",
-      "p5_price": 185907,
-      "p95_price": 325407,
-      "min_price": 176607,
-      "max_price": 325407
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 23,
-    "confidence": "medium"
+    "is_monotonic": true,
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

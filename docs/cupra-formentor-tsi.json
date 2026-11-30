@@ -1,6 +1,6 @@
 {
   "model_id": "cupra-formentor-tsi",
-  "calculated_at": "2026-11-23T19:59:28.075549+00:00",
+  "calculated_at": "2026-11-30T17:58:29.087947+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 342775,
-    "monthly_cost": 7141,
-    "cost_per_mil": 57,
+    "total_cost": 147188,
+    "monthly_cost": 3066,
+    "cost_per_mil": 25,
     "breakdown": {
-      "depreciation": 195587,
+      "depreciation": 0,
       "fuel": 72150,
       "tax": 22748,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 429900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 288207,
-        "confidence": "medium",
-        "data_points": 19
-      },
-      {
-        "year": 2,
-        "value": 257982,
-        "confidence": "medium",
-        "data_points": 52
-      },
-      {
-        "year": 3,
-        "value": 248635,
-        "confidence": "medium",
-        "data_points": 24
-      },
-      {
-        "year": 4,
-        "value": 234313,
-        "confidence": "medium",
-        "data_points": 16
-      },
-      {
-        "year": 5,
-        "value": 215567,
-        "confidence": "adjusted",
-        "data_points": 17
-      },
-      {
-        "year": 6,
-        "value": 198321,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 182455,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 167858,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

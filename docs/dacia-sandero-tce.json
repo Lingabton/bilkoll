@@ -1,6 +1,6 @@
 {
   "model_id": "dacia-sandero-tce",
-  "calculated_at": "2026-11-23T19:59:28.089533+00:00",
+  "calculated_at": "2026-11-30T17:58:29.091280+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 188945,
-    "monthly_cost": 3936,
-    "cost_per_mil": 31,
+    "total_cost": 109480,
+    "monthly_cost": 2281,
+    "cost_per_mil": 18,
     "breakdown": {
-      "depreciation": 79465,
+      "depreciation": 0,
       "fuel": 61050,
       "tax": 20240,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 199900,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 171957,
-        "confidence": "medium",
-        "data_points": 42
-      },
-      {
-        "year": 2,
-        "value": 153078,
-        "confidence": "medium",
-        "data_points": 39
-      },
-      {
-        "year": 3,
-        "value": 125457,
-        "confidence": "medium",
-        "data_points": 58
-      },
-      {
-        "year": 4,
-        "value": 120435,
-        "confidence": "medium",
-        "data_points": 11
-      },
-      {
-        "year": 5,
-        "value": 110800,
-        "confidence": "adjusted",
-        "data_points": 12
-      },
-      {
-        "year": 6,
-        "value": 106105,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 93372,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 82167,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

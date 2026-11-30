@@ -1,31 +1,13 @@
 {
   "model_id": "byd-atto3-comfort",
-  "scraped_at": "2026-11-23T17:29:22.352979+00:00",
+  "scraped_at": "2026-11-30T17:11:57.769760+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2024": {
-      "median_price": 409107,
-      "count": 1,
-      "total_on_page": 1,
-      "price_type": "estimated_transaction",
-      "median_mileage_mil": 20240
-    },
-    "2023": {
-      "median_price": 251007,
-      "count": 5,
-      "total_on_page": 5,
-      "price_type": "estimated_transaction",
-      "p5_price": 241707,
-      "p95_price": 260307,
-      "min_price": 241707,
-      "max_price": 260307
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 1,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

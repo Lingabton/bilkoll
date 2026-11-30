@@ -1,94 +1,13 @@
 {
   "model_id": "volvo-xc60-b5-bensin",
-  "scraped_at": "2026-11-23T16:02:53.926572+00:00",
+  "scraped_at": "2026-11-30T16:43:15.240509+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 464814,
-      "count": 250,
-      "total_on_page": 948,
-      "price_type": "estimated_transaction",
-      "p5_price": 404364,
-      "p95_price": 511407,
-      "min_price": 27909,
-      "max_price": 556791
-    },
-    "2024": {
-      "median_price": 371907,
-      "count": 250,
-      "total_on_page": 817,
-      "price_type": "estimated_transaction",
-      "p5_price": 318897,
-      "p95_price": 427707,
-      "min_price": 268677,
-      "max_price": 464535
-    },
-    "2023": {
-      "median_price": 344007,
-      "count": 248,
-      "total_on_page": 513,
-      "price_type": "estimated_transaction",
-      "p5_price": 278814,
-      "p95_price": 446307,
-      "min_price": 250914,
-      "max_price": 497457
-    },
-    "2022": {
-      "median_price": 353214,
-      "count": 243,
-      "total_on_page": 415,
-      "price_type": "estimated_transaction",
-      "p5_price": 267840,
-      "p95_price": 446307,
-      "min_price": 47523,
-      "max_price": 501270
-    },
-    "2021": {
-      "median_price": 306807,
-      "count": 249,
-      "total_on_page": 533,
-      "price_type": "estimated_transaction",
-      "p5_price": 231570,
-      "p95_price": 358050,
-      "min_price": 35433,
-      "max_price": 414770
-    },
-    "2020": {
-      "median_price": 288114,
-      "count": 247,
-      "total_on_page": 406,
-      "price_type": "estimated_transaction",
-      "p5_price": 232407,
-      "p95_price": 362514,
-      "min_price": 45570,
-      "max_price": 432264
-    },
-    "2019": {
-      "median_price": 269142,
-      "count": 241,
-      "total_on_page": 266,
-      "price_type": "estimated_transaction",
-      "p5_price": 186186,
-      "p95_price": 344007,
-      "min_price": 40083,
-      "max_price": 390507
-    },
-    "2018": {
-      "median_price": 264957,
-      "count": 241,
-      "total_on_page": 258,
-      "price_type": "estimated_transaction",
-      "p5_price": 195207,
-      "p95_price": 334707,
-      "min_price": 157170,
-      "max_price": 408270
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 241,
-    "confidence": "high"
+    "is_monotonic": true,
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model_id": "mg-zs-ev-lr",
-  "calculated_at": "2026-11-23T19:59:28.097346+00:00",
+  "calculated_at": "2026-11-30T17:58:29.093629+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 205872,
-    "monthly_cost": 4289,
-    "cost_per_mil": 34,
+    "total_cost": 53126,
+    "monthly_cost": 1107,
+    "cost_per_mil": 9,
     "breakdown": {
-      "depreciation": 152746,
+      "depreciation": 0,
       "fuel": 17496,
       "tax": 1440,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 299900,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 188978,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 2,
-        "value": 173859,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 3,
-        "value": 159950,
-        "confidence": "adjusted",
-        "data_points": 2
-      },
-      {
-        "year": 4,
-        "value": 147154,
-        "confidence": "adjusted",
-        "data_points": 14
-      },
-      {
-        "year": 5,
-        "value": 139407,
-        "confidence": "medium",
-        "data_points": 57
-      },
-      {
-        "year": 6,
-        "value": 122678,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 107956,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 95001,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

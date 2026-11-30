@@ -1,6 +1,6 @@
 {
   "model_id": "nissan-qashqai-epower",
-  "calculated_at": "2026-11-23T19:59:28.094601+00:00",
+  "calculated_at": "2026-11-30T17:58:29.092785+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 270585,
-    "monthly_cost": 5637,
-    "cost_per_mil": 45,
+    "total_cost": 114892,
+    "monthly_cost": 2394,
+    "cost_per_mil": 19,
     "breakdown": {
-      "depreciation": 155693,
+      "depreciation": 0,
       "fuel": 57720,
       "tax": 18182,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 388100,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 300380,
-        "confidence": "medium",
-        "data_points": 87
-      },
-      {
-        "year": 2,
-        "value": 278070,
-        "confidence": "medium",
-        "data_points": 61
-      },
-      {
-        "year": 3,
-        "value": 241707,
-        "confidence": "medium",
-        "data_points": 83
-      },
-      {
-        "year": 4,
-        "value": 232407,
-        "confidence": "medium",
-        "data_points": 35
-      },
-      {
-        "year": 5,
-        "value": 175770,
-        "confidence": "medium",
-        "data_points": 31
-      },
-      {
-        "year": 6,
-        "value": 154677,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 136116,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 119782,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

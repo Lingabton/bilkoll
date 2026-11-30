@@ -1,67 +1,13 @@
 {
   "model_id": "nissan-qashqai-epower",
-  "scraped_at": "2026-11-23T19:45:24.182533+00:00",
+  "scraped_at": "2026-11-30T17:52:21.332805+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 300380,
-      "count": 87,
-      "total_on_page": 88,
-      "price_type": "estimated_transaction",
-      "p5_price": 269607,
-      "p95_price": 339729,
-      "min_price": 260214,
-      "max_price": 366328,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 278070,
-      "count": 61,
-      "total_on_page": 69,
-      "price_type": "estimated_transaction",
-      "p5_price": 240870,
-      "p95_price": 399342,
-      "min_price": 226827,
-      "max_price": 431103,
-      "median_mileage_mil": 20240
-    },
-    "2023": {
-      "median_price": 241707,
-      "count": 83,
-      "total_on_page": 88,
-      "price_type": "estimated_transaction",
-      "p5_price": 194835,
-      "p95_price": 278070,
-      "min_price": 32643,
-      "max_price": 288207
-    },
-    "2022": {
-      "median_price": 232407,
-      "count": 35,
-      "total_on_page": 37,
-      "price_type": "estimated_transaction",
-      "p5_price": 185907,
-      "p95_price": 278907,
-      "min_price": 176607,
-      "max_price": 278907
-    },
-    "2021": {
-      "median_price": 175770,
-      "count": 31,
-      "total_on_page": 36,
-      "price_type": "estimated_transaction",
-      "p5_price": 148707,
-      "p95_price": 251007,
-      "min_price": 144150,
-      "max_price": 268770,
-      "median_mileage_mil": 2500
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 31,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

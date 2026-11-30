@@ -1,6 +1,6 @@
 {
   "model_id": "kia-ev6-lr",
-  "calculated_at": "2026-11-23T19:59:28.053325+00:00",
+  "calculated_at": "2026-11-30T17:58:29.083051+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 327041,
-    "monthly_cost": 6813,
-    "cost_per_mil": 55,
+    "total_cost": 60698,
+    "monthly_cost": 1265,
+    "cost_per_mil": 10,
     "breakdown": {
-      "depreciation": 266343,
+      "depreciation": 0,
       "fuel": 18468,
       "tax": 1440,
       "insurance": {
@@ -30,57 +30,9 @@
         "value": 596400,
         "confidence": "fixed",
         "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 502107,
-        "confidence": "medium",
-        "data_points": 84
-      },
-      {
-        "year": 2,
-        "value": 425470,
-        "confidence": "medium",
-        "data_points": 28
-      },
-      {
-        "year": 3,
-        "value": 371070,
-        "confidence": "medium",
-        "data_points": 139
-      },
-      {
-        "year": 4,
-        "value": 330057,
-        "confidence": "medium",
-        "data_points": 75
-      },
-      {
-        "year": 5,
-        "value": 290450,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 255596,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 224924,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 197933,
-        "confidence": "estimated",
-        "data_points": 0
       }
     ]
   },
-  "confidence": "medium",
+  "confidence": "low",
   "data_quality_notes": []
 }

@@ -1,97 +1,13 @@
 {
   "model_id": "volvo-v60-t6-phev",
-  "scraped_at": "2026-11-23T18:28:36.357510+00:00",
+  "scraped_at": "2026-11-30T17:30:09.099331+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 398970,
-      "count": 248,
-      "total_on_page": 428,
-      "price_type": "estimated_transaction",
-      "p5_price": 370605,
-      "p95_price": 417570,
-      "min_price": 276210,
-      "max_price": 504897,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 324570,
-      "count": 242,
-      "total_on_page": 368,
-      "price_type": "estimated_transaction",
-      "p5_price": 278907,
-      "p95_price": 390507,
-      "min_price": 232407,
-      "max_price": 464907
-    },
-    "2023": {
-      "median_price": 315270,
-      "count": 242,
-      "total_on_page": 288,
-      "price_type": "estimated_transaction",
-      "p5_price": 232407,
-      "p95_price": 395157,
-      "min_price": 212970,
-      "max_price": 646257
-    },
-    "2022": {
-      "median_price": 278907,
-      "count": 247,
-      "total_on_page": 260,
-      "price_type": "estimated_transaction",
-      "p5_price": 194835,
-      "p95_price": 371814,
-      "min_price": 31713,
-      "max_price": 395250,
-      "median_mileage_mil": 8
-    },
-    "2021": {
-      "median_price": 259470,
-      "count": 245,
-      "total_on_page": 283,
-      "price_type": "estimated_transaction",
-      "p5_price": 194370,
-      "p95_price": 316107,
-      "min_price": 153357,
-      "max_price": 367257
-    },
-    "2020": {
-      "median_price": 231570,
-      "count": 243,
-      "total_on_page": 342,
-      "price_type": "estimated_transaction",
-      "p5_price": 167307,
-      "p95_price": 291090,
-      "min_price": 129642,
-      "max_price": 325314
-    },
-    "2019": {
-      "median_price": 209157,
-      "count": 244,
-      "total_on_page": 331,
-      "price_type": "estimated_transaction",
-      "p5_price": 153450,
-      "p95_price": 278907,
-      "min_price": 116250,
-      "max_price": 343170,
-      "median_mileage_mil": 5522
-    },
-    "2018": {
-      "median_price": 167307,
-      "count": 176,
-      "total_on_page": 184,
-      "price_type": "estimated_transaction",
-      "p5_price": 102114,
-      "p95_price": 267561,
-      "min_price": 83607,
-      "max_price": 1627035
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 176,
-    "confidence": "high"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

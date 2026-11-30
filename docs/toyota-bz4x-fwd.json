@@ -1,6 +1,6 @@
 {
   "model_id": "toyota-bz4x-fwd",
-  "calculated_at": "2026-11-23T19:59:28.074645+00:00",
+  "calculated_at": "2026-11-30T17:58:29.087682+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 247736,
-    "monthly_cost": 5161,
-    "cost_per_mil": 41,
+    "total_cost": 58654,
+    "monthly_cost": 1222,
+    "cost_per_mil": 10,
     "breakdown": {
-      "depreciation": 189082,
+      "depreciation": 0,
       "fuel": 16524,
       "tax": 1440,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 479900,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 464907,
-        "confidence": "medium",
-        "data_points": 52
-      },
-      {
-        "year": 2,
-        "value": 371488,
-        "confidence": "medium",
-        "data_points": 14
-      },
-      {
-        "year": 3,
-        "value": 316107,
-        "confidence": "medium",
-        "data_points": 40
-      },
-      {
-        "year": 4,
-        "value": 290818,
-        "confidence": "adjusted",
-        "data_points": 8
-      },
-      {
-        "year": 5,
-        "value": 267552,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 6,
-        "value": 262798,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 231262,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 203510,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

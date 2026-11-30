@@ -1,35 +1,13 @@
 {
   "model_id": "bmw-x3-phev",
-  "scraped_at": "2026-11-23T19:53:51.883487+00:00",
+  "scraped_at": "2026-11-30T17:55:48.046026+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 604314,
-      "count": 89,
-      "total_on_page": 92,
-      "price_type": "estimated_transaction",
-      "p5_price": 519870,
-      "p95_price": 743070,
-      "min_price": 46593,
-      "max_price": 929535,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 423150,
-      "count": 25,
-      "total_on_page": 25,
-      "price_type": "estimated_transaction",
-      "p5_price": 362607,
-      "p95_price": 556698,
-      "min_price": 362607,
-      "max_price": 697314
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 25,
-    "confidence": "medium"
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

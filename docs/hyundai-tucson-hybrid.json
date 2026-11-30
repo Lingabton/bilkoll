@@ -1,6 +1,6 @@
 {
   "model_id": "hyundai-tucson-hybrid",
-  "calculated_at": "2026-11-23T19:59:28.072753+00:00",
+  "calculated_at": "2026-11-30T17:58:29.087103+00:00",
   "assumptions": {
     "mileage_per_year": 1500,
     "ownership_years": 4,
@@ -8,11 +8,11 @@
     "electricity_price_kr_per_kwh": 1.5
   },
   "result": {
-    "total_cost": 225542,
-    "monthly_cost": 4699,
-    "cost_per_mil": 38,
+    "total_cost": 131978,
+    "monthly_cost": 2750,
+    "cost_per_mil": 22,
     "breakdown": {
-      "depreciation": 93564,
+      "depreciation": 0,
       "fuel": 71040,
       "tax": 22748,
       "insurance": {
@@ -29,54 +29,6 @@
         "year": 0,
         "value": 329900,
         "confidence": "fixed",
-        "data_points": 0
-      },
-      {
-        "year": 1,
-        "value": 303508,
-        "confidence": "adjusted",
-        "data_points": 49
-      },
-      {
-        "year": 2,
-        "value": 279227,
-        "confidence": "adjusted",
-        "data_points": 7
-      },
-      {
-        "year": 3,
-        "value": 256888,
-        "confidence": "adjusted",
-        "data_points": 10
-      },
-      {
-        "year": 4,
-        "value": 236336,
-        "confidence": "adjusted",
-        "data_points": 67
-      },
-      {
-        "year": 5,
-        "value": 217429,
-        "confidence": "adjusted",
-        "data_points": 39
-      },
-      {
-        "year": 6,
-        "value": 212702,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 7,
-        "value": 187177,
-        "confidence": "estimated",
-        "data_points": 0
-      },
-      {
-        "year": 8,
-        "value": 164716,
-        "confidence": "estimated",
         "data_points": 0
       }
     ]

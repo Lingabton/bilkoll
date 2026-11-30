@@ -1,80 +1,13 @@
 {
   "model_id": "hyundai-kona-ev",
-  "scraped_at": "2026-11-23T16:48:47.400159+00:00",
+  "scraped_at": "2026-11-30T16:55:53.344182+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 392227,
-      "count": 8,
-      "total_on_page": 8,
-      "price_type": "estimated_transaction",
-      "p5_price": 348750,
-      "p95_price": 427707,
-      "min_price": 348750,
-      "max_price": 427707,
-      "median_mileage_mil": 20250
-    },
-    "2024": {
-      "median_price": 306807,
-      "count": 9,
-      "total_on_page": 9,
-      "price_type": "estimated_transaction",
-      "p5_price": 278070,
-      "p95_price": 371907,
-      "min_price": 278070,
-      "max_price": 371907,
-      "median_mileage_mil": 20241
-    },
-    "2023": {
-      "median_price": 334707,
-      "count": 5,
-      "total_on_page": 5,
-      "price_type": "estimated_transaction",
-      "p5_price": 260307,
-      "p95_price": 404457,
-      "min_price": 260307,
-      "max_price": 404457
-    },
-    "2022": {
-      "median_price": 212040,
-      "count": 9,
-      "total_on_page": 9,
-      "price_type": "estimated_transaction",
-      "p5_price": 176607,
-      "p95_price": 260214,
-      "min_price": 176607,
-      "max_price": 260214
-    },
-    "2021": {
-      "median_price": 200782,
-      "count": 4,
-      "total_on_page": 4,
-      "price_type": "estimated_transaction",
-      "min_price": 111507,
-      "max_price": 241242
-    },
-    "2020": {
-      "median_price": 183623,
-      "count": 6,
-      "total_on_page": 7,
-      "price_type": "estimated_transaction",
-      "p5_price": 167307,
-      "p95_price": 204414,
-      "min_price": 167307,
-      "max_price": 204414
-    },
-    "2019": {
-      "median_price": 278907,
-      "count": 1,
-      "total_on_page": 1,
-      "price_type": "estimated_transaction"
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 1,
+    "is_monotonic": true,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }

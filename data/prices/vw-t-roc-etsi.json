@@ -1,95 +1,13 @@
 {
   "model_id": "vw-t-roc-etsi",
-  "scraped_at": "2026-11-23T18:39:39.582328+00:00",
+  "scraped_at": "2026-11-30T17:34:33.264816+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 304296,
-      "count": 36,
-      "total_on_page": 37,
-      "price_type": "estimated_transaction",
-      "p5_price": 258447,
-      "p95_price": 362607,
-      "min_price": 255285,
-      "max_price": 371907,
-      "median_mileage_mil": 20251
-    },
-    "2024": {
-      "median_price": 255657,
-      "count": 75,
-      "total_on_page": 71,
-      "price_type": "estimated_transaction",
-      "p5_price": 237057,
-      "p95_price": 273420,
-      "min_price": 222270,
-      "max_price": 278070
-    },
-    "2023": {
-      "median_price": 209157,
-      "count": 137,
-      "total_on_page": 138,
-      "price_type": "estimated_transaction",
-      "p5_price": 180885,
-      "p95_price": 260307,
-      "min_price": 36735,
-      "max_price": 1142970
-    },
-    "2022": {
-      "median_price": 195207,
-      "count": 57,
-      "total_on_page": 58,
-      "price_type": "estimated_transaction",
-      "p5_price": 158007,
-      "p95_price": 297507,
-      "min_price": 148707,
-      "max_price": 316107
-    },
-    "2021": {
-      "median_price": 176607,
-      "count": 26,
-      "total_on_page": 26,
-      "price_type": "estimated_transaction",
-      "p5_price": 148614,
-      "p95_price": 227757,
-      "min_price": 147870,
-      "max_price": 250170
-    },
-    "2020": {
-      "median_price": 185535,
-      "count": 31,
-      "total_on_page": 32,
-      "price_type": "estimated_transaction",
-      "p5_price": 129270,
-      "p95_price": 278907,
-      "min_price": 111600,
-      "max_price": 288300
-    },
-    "2019": {
-      "median_price": 178932,
-      "count": 18,
-      "total_on_page": 20,
-      "price_type": "estimated_transaction",
-      "p5_price": 102207,
-      "p95_price": 278907,
-      "min_price": 102207,
-      "max_price": 278907
-    },
-    "2018": {
-      "median_price": 166470,
-      "count": 27,
-      "total_on_page": 30,
-      "price_type": "estimated_transaction",
-      "p5_price": 110670,
-      "p95_price": 223014,
-      "min_price": 110577,
-      "max_price": 227757
-    }
-  },
+  "years": {},
   "validation": {
-    "is_monotonic": false,
-    "min_count_per_year": 18,
-    "confidence": "medium"
+    "is_monotonic": true,
+    "min_count_per_year": 0,
+    "confidence": "low"
   }
 }

@@ -1,52 +1,13 @@
 {
   "model_id": "lexus-nx-350h",
-  "scraped_at": "2026-11-23T19:56:21.637096+00:00",
+  "scraped_at": "2026-11-30T17:57:08.452647+00:00",
   "source": "autouncle",
   "price_type": "estimated_transaction",
   "asking_price_discount": 0.93,
-  "years": {
-    "2025": {
-      "median_price": 548607,
-      "count": 9,
-      "total_on_page": 9,
-      "price_type": "estimated_transaction",
-      "p5_price": 44640,
-      "p95_price": 585807,
-      "min_price": 44640,
-      "max_price": 585807
-    },
-    "2024": {
-      "median_price": 474248,
-      "count": 4,
-      "total_on_page": 4,
-      "price_type": "estimated_transaction",
-      "min_price": 418407,
-      "max_price": 497457
-    },
-    "2023": {
-      "median_price": 463507,
-      "count": 8,
-      "total_on_page": 9,
-      "price_type": "estimated_transaction",
-      "p5_price": 418221,
-      "p95_price": 530007,
-      "min_price": 418221,
-      "max_price": 530007
-    },
-    "2022": {
-      "median_price": 437007,
-      "count": 9,
-      "total_on_page": 10,
-      "price_type": "estimated_transaction",
-      "p5_price": 398970,
-      "p95_price": 492807,
-      "min_price": 398970,
-      "max_price": 492807
-    }
-  },
+  "years": {},
   "validation": {
     "is_monotonic": true,
-    "min_count_per_year": 4,
+    "min_count_per_year": 0,
     "confidence": "low"
   }
 }
